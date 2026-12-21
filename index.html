@@ -1,211 +1,386 @@
 <!DOCTYPE html>
-<html lang="tr">
-
+<html lang="en">
 <head>
-    <meta charset="utf-8">
-    <title>Anakin Skywalker</title>
-    <style>
-        #div1 {
-            background-color: #ffe81f;
-            text-align: center;
-            height: 450px;
-            margin-left: 250px;
-            margin-right: 250px;
-            font-family: fantasy;
-            font-size: large;
-            margin-top: 50px;
-        }
-
-        #img1 {
-            border-radius: 50%;
-            margin-top: 50px;
-        }
-
-        #as {
-            color: black;
-            margin: 0 15px;
-            text-decoration: none;
-        }
-
-        #div2,
-        #div3,
-        #div4 {
-            margin-top: 50px;
-            margin-bottom: 50px;
-            margin-left: 250px;
-            margin-right: 250px;
-            background-color: #ffe81f;
-            color: black;
-            font-family: Blippo, fantasy;
-            padding: 20px;
-        }
-
-        #icerik,
-        #icerik2,
-        #icerik3 {
-            display: none;
-        }
-
-        #messageFormContainer {
-            display: none;
-            text-align: center;
-            background-color: #ffe81f;
-            padding: 20px;
-            margin-top: 50px;
-            margin-bottom: 50px;
-            margin-left: 250px;
-            margin-right: 250px;
-        }
-
-        #messageForm {
-            display: inline-block;
-            text-align: left;
-        }
-
-        #messageForm label {
-            display: block;
-            margin-top: 10px;
-        }
-
-        #messageForm input,
-        #messageForm textarea {
-            width: 100%;
-            padding: 8px;
-            margin-top: 5px;
-        }
-
-        #messageForm button {
-            margin-top: 20px;
-            padding: 10px 20px;
-            background-color: #007BFF;
-            color: white;
-            border: none;
-            cursor: pointer;
-        }
-    </style>
-    <script src="jquery-3.7.1.min.js"></script>
-
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yusuf Serhat Temel</title>
+<meta name="description" content="Yusuf Serhat Temel builds simulations, digital twins and games in Python, C++ and Unity/C#, and is looking for an Erasmus+ traineeship from July 2027.">
+<meta property="og:title" content="Yusuf Serhat Temel">
+<meta property="og:description" content="Simulations, digital twins and games in Python, C++ and Unity/C#. Looking for an Erasmus+ traineeship from July 2027.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M3 30C3 18 12 6 16 2C20 6 29 18 29 30Z' fill='%23c8955a'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap">
+<style>
+/* VOICE   personal portfolio as an illustrated poster: warm, exact, unhurried
+   IDEA    an isometric game map of the Harran plain: mud-brick beehive domes, a canal, cotton parcels
+   PICTURE full-width tile map at dawn under the name; click a dry parcel and water runs to it from the canal
+   COLOUR  white page; adobe leads (map, closing band); canal turquoise supports (links, Erasmus+); isot red marks the internship ask
+   TYPE    Archivo only: 125 width heavy for the name and headings (the flat, wide plain), 100 for text, 87.5 for dates and stacks
+   LAYOUT  laptop: name in the sky's top-left, map full-bleed beneath with domes rising right of the text; projects as art-left rows; phone: name, map strip, rows stacked */
+:root{color-scheme:light dark;
+--bg:light-dark(#fff,#15120f);--ink:light-dark(#24190f,#efe6da);--mut:light-dark(#5e4f41,#bdae9c);--rule:light-dark(#eadfcf,#3a3128);
+--water:light-dark(#0b6e79,#63c3cc);--isot:light-dark(#9b1d2e,#e66f7f);--on-isot:light-dark(#fff,#15120f);
+--sand:light-dark(#f5e9d5,#241d17);--art:light-dark(#0b5f69,#86cdd3);--band:light-dark(#c8955a,#b5874f);
+--sky1:light-dark(#76aad6,#070d18);--sky2:light-dark(#c3dbea,#15263f);--haze:light-dark(#f4dcbc,#2d3754);--sun:light-dark(#fff4de,#eee6d1);--stars:light-dark(transparent,rgba(255,255,255,.85));
+--dry:light-dark(#d4a368,#6f5339);--dry2:light-dark(#c69157,#634a33);--wet:light-dark(#80573a,#3d2c1f);--cot:light-dark(#6f9140,#37532b);--cot2:light-dark(#628436,#304a26);
+--boll:light-dark(#fffaf0,#cdc6b6);--can:light-dark(#1f8d99,#1e6a76);--road:light-dark(#edd9b5,#7a6853);--pl:light-dark(#f1e4ce,#8f806c);--edge:light-dark(rgba(110,70,30,.26),rgba(0,0,0,.38));
+--w-lt:light-dark(#ebc993,#a8977f);--w-sh:light-dark(#bb844b,#584a3c);--d-lt:light-dark(#f3d6a5,#cbb99b);--d-sh:light-dark(#ad7740,#4f4235);--hole:light-dark(#5a3a1f,#f2c66c);--shade:light-dark(#6b4423,#000)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Archivo,system-ui,sans-serif;font-stretch:100%;overflow-x:clip}
+a{color:inherit;text-decoration-color:var(--water);text-decoration-thickness:2px;text-underline-offset:3px}
+a:hover{color:var(--water)}
+:focus-visible{outline:3px solid var(--water);outline-offset:3px;border-radius:4px}
+h1,h2,h3{font-stretch:125%;line-height:1.05;letter-spacing:-.02em;margin:0;text-wrap:balance}
+.band{padding:clamp(32px,4.4vw,60px) max(5vw,16px)}
+.wrap{max-width:1240px;margin-inline:auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
 </head>
+<body>
+<a class="skip" href="#tools">Skip to projects</a>
 
-<body background="stars.jpg">
+<style>
+.skip{position:absolute;left:16px;top:-80px;z-index:9;background:var(--ink);color:var(--bg);padding:10px 14px;border-radius:8px;text-decoration:none}
+.skip:focus{top:12px;color:var(--bg)}
+.hero{position:relative;overflow:hidden;container-type:inline-size;--h:clamp(380px,37.5cqw,640px);--s:min(100cqw / 1600,var(--h) / 600);
+background:radial-gradient(1.6px 1.6px at 62% 14%,var(--stars),transparent),radial-gradient(1.2px 1.2px at 71% 31%,var(--stars),transparent),radial-gradient(1.4px 1.4px at 84% 9%,var(--stars),transparent),radial-gradient(1.1px 1.1px at 93% 24%,var(--stars),transparent),radial-gradient(1.3px 1.3px at 55% 38%,var(--stars),transparent),radial-gradient(1.2px 1.2px at 77% 46%,var(--stars),transparent),radial-gradient(1.5px 1.5px at 4% 6%,var(--stars),transparent),linear-gradient(var(--sky1),var(--sky2))}
+.nav{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:0 24px;padding:10px max(5vw,16px) 0;font-size:15px;font-weight:600;max-width:calc(1240px + 2 * max(5vw,16px));margin-inline:auto}
+.nav a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}
+.nav a:hover{text-decoration:underline;text-decoration-color:var(--water)}
+.intro{position:relative;z-index:1;padding:4px max(5vw,16px) 12px;max-width:calc(1240px + 2 * max(5vw,16px));margin-inline:auto}
+h1{font-size:clamp(30px,8.6vw,96px);font-weight:820;max-width:11em}
+.lede{font-size:clamp(18px,1.55vw,21px);line-height:1.5;max-width:35em;margin:18px 0 0}
+.ask{font-weight:650;max-width:35em;margin:10px 0 0}
+.acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.btn{font:inherit;font-size:16px;font-weight:600;display:inline-flex;align-items:center;min-height:46px;padding:0 18px;border-radius:999px;border:2px solid currentColor;color:inherit;background:transparent;text-decoration:none;cursor:pointer}
+.btn:hover{color:inherit;background:color-mix(in srgb,currentColor 9%,transparent)}
+.btn.pri{background:var(--isot);border-color:var(--isot);color:var(--on-isot)}
+.btn.pri:hover{background:color-mix(in srgb,var(--isot) 84%,#000);color:var(--on-isot)}
+.plain{display:block;width:100%;height:clamp(210px,46cqw,300px);margin-top:6px;-webkit-tap-highlight-color:transparent}
+@media (min-width:900px){.intro{padding-bottom:calc(var(--s) * 132)}.plain{height:var(--h);margin-top:calc(var(--s) * 350 - var(--h))}}
+#plain .t{stroke:var(--edge);stroke-width:1;stroke-linejoin:round;transition:fill .7s}
+#plain .dry{fill:var(--dry);cursor:pointer}#plain .dry.s2{fill:var(--dry2)}#plain .dry:hover{fill:var(--wet)}
+#plain .wet{fill:var(--wet)}#plain .cot{fill:var(--cot)}#plain .cot.s2{fill:var(--cot2)}#plain .can{fill:var(--can)}#plain .road{fill:var(--road)}#plain .pl{fill:var(--pl)}
+#plain .x{fill:none;pointer-events:none}#plain .x-dry,#plain .x-wet{fill:url(#fur)}#plain .x-cot{fill:url(#dot)}#plain .x-can{fill:url(#rip)}
+#plain .fu{fill:var(--shade);fill-opacity:.15}#plain .bo{fill:var(--boll);fill-opacity:.9}#plain .ri{fill:none;stroke:#fff;stroke-opacity:.4;stroke-width:1.7;stroke-linecap:round}
+#plain .h0{stop-color:var(--haze);stop-opacity:.93}#plain .h1{stop-color:var(--haze);stop-opacity:0}#plain .g0{stop-color:var(--d-sh)}#plain .g1{stop-color:var(--d-lt)}
+#plain .gr{fill:var(--haze)}#plain .su{fill:var(--sun)}#plain .sg{fill:url(#sgl)}#plain .s0{stop-color:var(--sun);stop-opacity:.75}#plain .s1{stop-color:var(--sun);stop-opacity:0}#plain .sh{fill:var(--shade);opacity:.14}#plain .bc{fill:none;stroke:var(--d-sh);stroke-opacity:.38;stroke-width:1.3}
+#plain .wl{fill:var(--w-sh)}#plain .wr{fill:var(--w-lt)}#plain .wt{fill:var(--pl)}#plain .dm{fill:url(#dg);stroke:var(--edge)}#plain .dl{fill:none;stroke:var(--d-lt);stroke-width:2.2}#plain .ho{fill:var(--hole)}
+#plain .wl,#plain .wr,#plain .wt{stroke:var(--edge);stroke-linejoin:round}
+.cap{margin:0 auto;padding:10px max(5vw,16px) 0;font-size:14px;color:var(--mut);max-width:calc(1240px + 2 * max(5vw,16px))}
+</style>
+<header class="hero" id="top">
+  <nav class="nav" aria-label="Sections">
+    <a href="#tools">Simulations</a><a href="#games">Games</a><a href="#education">Education</a><a href="#contact">Contact</a>
+  </nav>
+  <div class="intro">
+    <h1>Yusuf Serhat Temel</h1>
+    <p class="lede">I build simulations, digital twins and games in Python, C++ and Unity/C#. I’m a fourth-year Computer Engineering student at Harran University in Şanlıurfa, Türkiye, and spent Erasmus+ semesters in Kraków and Castelo Branco.</p>
+    <p class="ask">Looking for an Erasmus+ traineeship from July 2027, in a research group (digital twins, data assimilation) or a game studio (gameplay, tools, AI).</p>
+    <div class="acts">
+      <a class="btn pri" href="mailto:yusuf107tml@gmail.com">yusuf107tml@gmail.com</a>
+      <button class="btn" type="button" data-copy="yusuf107tml@gmail.com">Copy email</button>
+      <a class="btn" href="https://github.com/YSerhatTemel">GitHub</a>
+      <a class="btn" href="https://www.linkedin.com/in/yusuf-serhat-temel">LinkedIn</a>
+      <a class="btn" href="cv.pdf" hidden>CV (PDF)</a>
+    </div>
+  </div>
+  <svg class="plain" id="plain" viewBox="0 0 1600 600" preserveAspectRatio="xMidYMax slice" aria-hidden="true"></svg>
+</header>
+<p class="cap">The Harran plain in Şanlıurfa, drawn as a tile map. Click a dry field to water it.</p>
 
-    <div id="div1">
-        <h1 style="color:#43a5cf; padding-top:20px;">Anakin Skywalker</h1>
-        <img src="HaydenChristensen.jpg" alt="Anakin" id="img1" width="200px" height="200px" style=" padding-top: 0px;">
-        <script>
-            document.getElementById("img1").addEventListener("click", function () {
-    const gorsel = this;
+<style>
+.sec h2{font-size:clamp(30px,4.2vw,46px);font-weight:780;margin-bottom:clamp(14px,2vw,24px)}
+.proj{display:grid;gap:clamp(16px,3vw,44px);align-items:center;padding-block:clamp(20px,2.6vw,32px);border-top:1px solid var(--rule)}
+@media (min-width:720px){.proj{grid-template-columns:minmax(0,5fr) minmax(0,7fr)}}
+.art{margin:0;position:relative;aspect-ratio:16/10;background:var(--sand);color:var(--art);border-radius:6px;overflow:hidden}
+.art svg,.art img{position:absolute;inset:0;width:100%;height:100%;display:block}
+.art img{object-fit:cover}
+.art .pp{fill:var(--sand)}.art .ik{fill:currentColor}.art .ik5{fill:currentColor;fill-opacity:.55}.art .ln{fill:none;stroke:currentColor}.art .ps{stroke:var(--sand)}
+.proj h3{font-size:clamp(22px,2.3vw,28px);font-weight:760}
+.meta{margin:6px 0 0;font-size:15px;font-stretch:87.5%;color:var(--mut)}
+.txt>p:not(.meta){margin:12px 0 0;max-width:38em}
+.links{display:flex;flex-wrap:wrap;gap:4px 20px;font-weight:600}
+.links a{display:inline-flex;align-items:center;min-height:44px}
+.also{border-top:1px solid var(--rule);padding-top:20px;margin:0;color:var(--mut);max-width:62em}
+</style>
+<main>
+<section class="band sec" id="tools" aria-labelledby="h-tools">
+ <div class="wrap">
+  <h2 id="h-tools">Simulations and tools</h2>
 
-    const ilkGorsel = "HaydenChristensen.jpg";
-    const ikinciGorsel = "images.jpg";
+  <article class="proj">
+   <figure class="art" data-art="filter" data-img="" data-alt=""><svg viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true"></svg></figure>
+   <div class="txt">
+    <h3>PFAS-Sentinel</h3>
+    <p class="meta">Physics-based digital twin in Python and TypeScript/React. Entry for the Xylem Global Student Innovation Challenge 2026</p>
+    <p>Forecasts when a water-treatment filter will start letting PFAS, the “forever chemicals”, through. The model is tested against three public measured datasets, and every figure is regenerated by scripts and checked in continuous integration.</p>
+    <p class="links"><a href="https://yserhattemel.github.io/pfas-sentinel">Open the web demo</a></p>
+   </div>
+  </article>
 
+  <article class="proj">
+   <figure class="art" data-art="field" data-img="" data-alt=""><svg viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true"></svg></figure>
+   <div class="txt">
+    <h3>Damla</h3>
+    <p class="meta">Irrigation planner with a data-assimilating digital twin, Python</p>
+    <p>Each day, soil sensor readings correct a simulation of the farm (ensemble Kalman filter), and a planner (mixed-integer linear programming) schedules the next seven days of irrigation. In a 30-season synthetic test on a virtual farm with Şanlıurfa weather, it came within 2% of a planner that knows the farm’s true parameters, in both water use and yield.</p>
+    <p>58 automated tests, a Flask REST and server-sent events API, and a mobile dashboard.</p>
+    <p class="links"><a href="https://github.com/YSerhatTemel/Damla">Read the code on GitHub</a></p>
+   </div>
+  </article>
 
-    if (gorsel.src.includes(ilkGorsel)) {
-        gorsel.src = ikinciGorsel;
-    } else {
-        gorsel.src = ilkGorsel;
-    }
+  <p class="also">Also: a <a href="https://github.com/YSerhatTemel/Course-Registration-System-Cpp">course registration system in C++</a> that plans ECTS loads with 0/1 knapsack and campus routes with Dijkstra’s algorithm, and a mobile fitness tracker (MVC, SQLite).</p>
+ </div>
+</section>
+
+<section class="band sec" id="games" aria-labelledby="h-games">
+ <div class="wrap">
+  <h2 id="h-games">Games</h2>
+
+  <article class="proj">
+   <figure class="art" data-art="match" data-img="" data-alt=""><svg viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true"></svg></figure>
+   <div class="txt">
+    <h3>Kâhin</h3>
+    <p class="meta">AI playtesting for match-3 levels, C# and Unity. Graduation project proposal</p>
+    <p>Planned design: a deterministic match-3 simulation shared by the game and a headless runner, so that thousands of games can run without the engine. Random, greedy and Monte Carlo tree search agents would play each level, and their results would estimate how hard the level will feel to players.</p>
+   </div>
+  </article>
+ </div>
+</section>
+
+<style>
+.tl{margin:4px 0 clamp(26px,3.4vw,40px)}
+.tl-row{position:relative;height:24px;font-size:14px;font-weight:650;font-stretch:87.5%}
+.tl-row span{position:absolute;top:0;white-space:nowrap}
+.tl-bar{position:relative;height:30px;border-radius:5px;background:var(--rule);overflow:hidden;margin:4px 0}
+.seg{position:absolute;top:0;bottom:0}
+.home{background:var(--band)}.away{background:var(--water)}
+.next{background:repeating-linear-gradient(135deg,var(--isot) 0 5px,transparent 5px 10px);box-shadow:inset 0 0 0 2px var(--isot)}
+.c-away{color:var(--water)}.c-next{color:var(--isot)}
+.yrs{height:22px;font-size:13px;font-weight:500;color:var(--mut)}
+.yrs span{border-left:1px solid var(--mut);padding-left:5px;height:22px;line-height:24px;top:-4px}
+.edu{display:grid;gap:22px 40px}
+@media (min-width:820px){.edu{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.edu h3{font-size:20px;font-weight:720;font-stretch:112.5%;letter-spacing:-.01em}
+.key{display:inline-block;width:14px;height:14px;border-radius:3px;margin-right:9px;vertical-align:-1px}
+.when{margin:6px 0 0;font-size:15px;font-stretch:87.5%;color:var(--mut)}
+.edu p:not(.when){margin:8px 0 0}
+.skills{display:grid;gap:18px 40px;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr))}
+.skills h3{font-size:17px;font-weight:720;font-stretch:100%;letter-spacing:0}
+.skills p{margin:6px 0 0;color:var(--mut)}
+</style>
+<section class="band sec" id="education" aria-labelledby="h-edu">
+ <div class="wrap">
+  <h2 id="h-edu">Education</h2>
+  <div class="tl" role="img" aria-label="Timeline from September 2023 to autumn 2027: Harran University, interrupted by Erasmus+ semesters in Kraków (March to July 2025) and Castelo Branco (February to July 2026), followed by the planned traineeship from July 2027.">
+   <div class="tl-row"><span class="c-away" style="left:36.73%">Kraków</span><span class="c-away" style="left:59.18%">Castelo Branco</span></div>
+   <div class="tl-bar">
+    <span class="seg home" style="left:0;width:36.73%"></span>
+    <span class="seg away" style="left:36.73%;width:10.21%"></span>
+    <span class="seg home" style="left:46.94%;width:12.24%"></span>
+    <span class="seg away" style="left:59.18%;width:12.25%"></span>
+    <span class="seg home" style="left:71.43%;width:22.45%"></span>
+    <span class="seg next" style="left:93.88%;width:6.12%"></span>
+   </div>
+   <div class="tl-row"><span style="left:0">Harran University</span><span class="c-next" style="right:0">Traineeship</span></div>
+   <div class="tl-row yrs"><span style="left:8.16%">2024</span><span style="left:32.65%">2025</span><span style="left:57.14%">2026</span><span style="left:81.63%">2027</span></div>
+  </div>
+  <div class="edu">
+   <div>
+    <h3><span class="key home" aria-hidden="true"></span>Harran University</h3>
+    <p class="when">Şanlıurfa, Türkiye. Sep 2023 to 2027 (expected)</p>
+    <p>B.Sc. Computer Engineering, fourth year. Top grades (AA) in Data Structures, Programming Languages, Systems Programming, Numerical Analysis and Web Programming.</p>
+   </div>
+   <div>
+    <h3><span class="key away" aria-hidden="true"></span>AGH University of Krakow</h3>
+    <p class="when">Poland. Erasmus+ semester, Mar to Jul 2025</p>
+    <p>Taught in English. 5.0 of 5.0 in Python for Data Science, Numerical Methods for Data Science, Microprocessor Technology and Programming Languages.</p>
+   </div>
+   <div>
+    <h3><span class="key away" aria-hidden="true"></span>Polytechnic Institute of Castelo Branco</h3>
+    <p class="when">Portugal. Erasmus+ semester, Feb to Jul 2026, 37 ECTS</p>
+    <p>Game Development, Artificial Intelligence (16/20) and Systems Programming (19/20, the highest grade in a class of 14).</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band sec" id="skills" aria-labelledby="h-skills">
+ <div class="wrap">
+  <h2 id="h-skills">Skills</h2>
+  <div class="skills">
+   <div><h3>Programming</h3><p>C#, C, C++, Python, JavaScript and TypeScript, SQL</p></div>
+   <div><h3>Game development</h3><p>Unity, WebGL, procedural sound effects, Bosca Ceoil</p></div>
+   <div><h3>Engineering practice</h3><p>Git and GitHub, continuous integration, automated testing with pytest, Visual Studio, VS Code</p></div>
+   <div><h3>Languages</h3><p>Turkish (native), English (B2)</p></div>
+  </div>
+ </div>
+</section>
+</main>
+
+<style>
+.contact{position:relative;background:var(--band);color:#24190f;margin-top:clamp(44px,5.5vw,78px)}
+.contact a{color:#24190f;text-decoration-color:#24190f}
+.contact :focus-visible{outline-color:#24190f}
+.village{position:absolute;left:0;bottom:100%;width:100%;height:clamp(40px,5vw,72px);display:block;fill:var(--band)}
+.contact h2{font-size:clamp(30px,4.2vw,46px);font-weight:780}
+.contact p{max-width:40em;margin:16px 0 0}
+.mail{font-size:clamp(20px,4.6vw,50px);font-weight:780;font-stretch:112.5%;letter-spacing:-.02em;line-height:1.1}
+.mail a{text-decoration-thickness:3px}
+.foot{padding:20px max(5vw,16px) 28px;font-size:14px;color:#3b2c1d;background:var(--band);border-top:1px solid rgba(36,25,15,.18)}
+</style>
+<section class="band contact" id="contact" aria-labelledby="h-contact">
+ <svg class="village" id="village" viewBox="0 0 1600 90" preserveAspectRatio="xMidYMax slice" aria-hidden="true"></svg>
+ <div class="wrap">
+  <h2 id="h-contact">Contact</h2>
+  <p>I’m looking for an on-site traineeship of two to three months, starting in July 2027, in a research group or a game studio. An Erasmus+ traineeship grant through my university can fund it, so the main cost to the host is mentoring.</p>
+  <p class="mail"><a href="mailto:yusuf107tml@gmail.com">yusuf107tml@gmail.com</a></p>
+  <div class="acts">
+   <button class="btn" type="button" data-copy="yusuf107tml@gmail.com">Copy email</button>
+   <a class="btn" href="https://github.com/YSerhatTemel">GitHub</a>
+   <a class="btn" href="https://www.linkedin.com/in/yusuf-serhat-temel">LinkedIn</a>
+   <a class="btn" href="cv.pdf" hidden>CV (PDF)</a>
+  </div>
+ </div>
+</section>
+<footer class="foot"><div class="wrap">© 2026 Yusuf Serhat Temel, Şanlıurfa, Türkiye</div></footer>
+
+<script>
+{
+const R=s=>()=>(s=s*16807%2147483647)/2147483647;
+const f=n=>Math.round(n*10)/10;
+const pts=a=>a.map(p=>f(p[0])+','+f(p[1])).join(' ');
+const poly=(a,at)=>`<polygon points="${pts(a)}" ${at}/>`;
+const calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* Hero: the Harran plain as an isometric tile map */
+const map=document.getElementById('plain');
+if(map){
+ const TW=112,TH=56,HZ=250,CX=800,IC=-1,JR=-1,rnd=R(4242);
+ const P=(i,j)=>[CX+(i-j)*TW/2,HZ+(i+j)*TH/2];
+ const HOUSES=[[1,1],[2,0],[2,1],[3,0],[3,1],[4,0],[5,0]];
+ const isHouse=(i,j)=>HOUSES.some(h=>h[0]===i&&h[1]===j);
+ const tiles=new Map();
+ for(let d=0;d<=13;d++)for(let k=-38;k<=38;k++){
+  if((k&1)!==(d&1))continue;
+  const i=(d+k)/2,j=(d-k)/2;let t;
+  if(i===IC)t='can';else if(j===JR)t='road';else if(isHouse(i,j))t='pl';
+  else{const di=Math.abs(i-IC),p=di<=2?.9:di<=4?.42:.14;t=rnd()<p?'cot':'dry'}
+  tiles.set(i+','+j,{i,j,t,s2:rnd()<.45?' s2':''});
+ }
+ let g=`<defs>
+ <linearGradient id="hg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" class="h0"/><stop offset="1" class="h1"/></linearGradient>
+ <linearGradient id="hf" x1="0" y1="0" x2="0" y2="1"><stop offset="0" class="h1"/><stop offset="1" class="h0"/></linearGradient>
+ <radialGradient id="sgl"><stop offset=".3" class="s0"/><stop offset="1" class="s1"/></radialGradient>
+ <linearGradient id="dg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" class="g0"/><stop offset=".66" class="g1"/><stop offset="1" class="g1"/></linearGradient>
+ <pattern id="fur" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(26.565)"><rect width="9" height="1.7" class="fu"/></pattern>
+ <pattern id="dot" width="14" height="7" patternUnits="userSpaceOnUse"><circle cx="3.5" cy="1.75" r="1.7" class="bo"/><circle cx="10.5" cy="5.25" r="1.7" class="bo"/></pattern>
+ <pattern id="rip" width="34" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(-26.565)"><path d="M3 6q5-3.5 10 0t10 0" class="ri"/></pattern>
+ </defs>`;
+ g+=`<circle cx="1330" cy="${HZ-18}" r="170" class="sg"/><circle cx="1330" cy="${HZ-18}" r="60" class="su"/>`;
+ g+=`<rect x="-2400" y="${HZ-120}" width="6400" height="120" fill="url(#hf)"/><rect x="-2400" y="${HZ}" width="6400" height="400" class="gr"/>`;
+ for(const o of tiles.values()){
+  const [x,y]=P(o.i,o.j);if(y>620)continue;
+  const q=pts([[x,y],[x+TW/2,y+TH/2],[x,y+TH],[x-TW/2,y+TH/2]]);
+  g+=`<g data-k="${o.i},${o.j}"><polygon class="t ${o.t}${o.s2}" points="${q}"/><polygon class="x x-${o.t}" points="${q}"/></g>`;
+ }
+ g+=`<rect x="-2400" y="${HZ}" width="6400" height="210" fill="url(#hg)" pointer-events="none"/>`;
+ const hs=HOUSES.slice().sort((a,b)=>(a[0]+a[1])-(b[0]+b[1])||a[0]-b[0]);
+ g+='<g class="sh">'+hs.map(([i,j])=>{const [x,y]=P(i,j);return `<ellipse cx="${x-66}" cy="${y+TH/2+2}" rx="78" ry="22"/>`}).join('')+'</g>';
+ for(const [i,j] of hs){
+  const [x,y]=P(i,j),cy=y+TH/2,hw=22,H=96,rx=TW*.39,ry=TH*.39,by=cy-hw;
+  const L=[x-TW/2,cy],B=[x,cy+TH/2],Rt=[x+TW/2,cy],T=[x,y],up=p=>[p[0],p[1]-hw];
+  g+=poly([L,B,up(B),up(L)],'class="wl"')+poly([B,Rt,up(Rt),up(B)],'class="wr"')+poly([up(T),up(Rt),up(B),up(L)],'class="wt"');
+  if(!isHouse(i+1,j)){const c=[x+TW/4,cy+TH/4],u=[TW*.06,-TH*.06];g+=poly([[c[0]-u[0],c[1]-u[1]],[c[0]+u[0],c[1]+u[1]],[c[0]+u[0],c[1]+u[1]-16],[c[0]-u[0],c[1]-u[1]-16]],'class="ho"')}
+  const P0=[x-rx,by],P1=[x-rx,by-H*.38],P2=[x-rx*.32,by-H*.9],P3=[x,by-H];
+  g+=`<path class="dm" d="M${f(P0[0])} ${f(P0[1])}C${f(P1[0])} ${f(P1[1])} ${f(P2[0])} ${f(P2[1])} ${x} ${by-H}C${f(2*x-P2[0])} ${f(P2[1])} ${f(2*x-P1[0])} ${f(P1[1])} ${f(x+rx)} ${f(by)}A${f(rx)} ${f(ry)} 0 0 1 ${f(x-rx)} ${f(by)}Z"/>`;
+  for(const t of [.2,.42,.62,.8]){const u=1-t,bx=u*u*u*P0[0]+3*u*u*t*P1[0]+3*u*t*t*P2[0]+t*t*t*P3[0],bz=u*u*u*P0[1]+3*u*u*t*P1[1]+3*u*t*t*P2[1]+t*t*t*P3[1],w=x-bx;g+=`<path class="bc" d="M${f(bx)} ${f(bz)}A${f(w)} ${f(ry*w/rx)} 0 0 0 ${f(x+w)} ${f(bz)}"/>`}
+  g+=`<path class="dl" d="M${x} ${by-H}C${f(2*x-P2[0])} ${f(P2[1])} ${f(2*x-P1[0])} ${f(P1[1])} ${f(x+rx)} ${f(by)}"/>`;
+  g+=`<ellipse class="ho" cx="${x}" cy="${by-H+5}" rx="3.6" ry="1.8"/>`;
+ }
+ map.innerHTML=g;
+ for(const el of map.querySelectorAll('[data-k]')){const o=tiles.get(el.dataset.k);o.a=el.firstChild;o.b=el.lastChild}
+ const setT=(o,t)=>{o.t=t;if(o.a){o.a.setAttribute('class',`t ${t}${o.s2}`);o.b.setAttribute('class',`x x-${t}`)}};
+ const nb=o=>[[1,0],[-1,0],[0,1],[0,-1]].map(([a,b])=>tiles.get((o.i+a)+','+(o.j+b))).filter(Boolean);
+ const isWet=t=>t==='can'||t==='cot'||t==='wet';
+ map.addEventListener('click',e=>{
+  const el=e.target.closest('[data-k]');if(!el)return;
+  const s=tiles.get(el.dataset.k);if(!s||s.t!=='dry')return;
+  const prev=new Map([[s,null]]),q=[s];let hit=null;
+  while(q.length){const o=q.shift();if(isWet(o.t)){hit=o;break}for(const n of nb(o))if(!prev.has(n)&&n.t!=='pl'){prev.set(n,o);q.push(n)}}
+  if(!hit)return;
+  const path=[];for(let o=prev.get(hit);o;o=prev.get(o))path.push(o);
+  path.filter(o=>o.t==='dry').forEach((o,n)=>setTimeout(()=>{if(o.t!=='dry')return;setT(o,'wet');setTimeout(()=>setT(o,'cot'),calm?0:900)},calm?0:n*110));
+ });
+ const mq=matchMedia('(min-width: 900px)');
+ const fit=()=>map.setAttribute('preserveAspectRatio',mq.matches?'xMidYMax meet':'xMidYMax slice');
+ fit();mq.addEventListener('change',fit);
+}
+
+/* One-ink drawings for projects without screenshots */
+const dots=(id,r,s)=>`<pattern id="${id}" width="${s}" height="${s}" patternUnits="userSpaceOnUse" patternTransform="rotate(30)"><rect width="${s}" height="${s}" class="pp"/><circle cx="${s/2}" cy="${s/2}" r="${r}" class="ik"/></pattern>`;
+const ART={
+ match(){
+  const r=R(11),N=6,c=24,x0=20,y0=28,g=[];
+  for(let y=0;y<N;y++){g[y]=[];for(let x=0;x<N;x++){let v,n=0;do{v=Math.floor(r()*5)}while(n++<30&&((x>1&&g[y][x-1]===v&&g[y][x-2]===v)||(y>1&&g[y-1][x]===v&&g[y-2][x]===v)));g[y][x]=v}}
+  const G=(v,x,y)=>v===0?`<circle cx="${x}" cy="${y}" r="7.5" class="ik"/>`:v===1?`<rect x="${x-7}" y="${y-7}" width="14" height="14" rx="2" class="ln" stroke-width="2.4"/>`:v===2?poly([[x,y-9],[x+9,y],[x,y+9],[x-9,y]],'class="ik"'):v===3?poly([[x,y-8],[x+8.5,y+7],[x-8.5,y+7]],'class="ln" stroke-width="2.3" stroke-linejoin="round"'):`<path d="M${x-7} ${y}H${x+7}M${x} ${y-7}V${y+7}" class="ln" stroke-width="5" stroke-linecap="round"/>`;
+  let s=`<rect x="${x0-6}" y="${y0-6}" width="${N*c+12}" height="${N*c+12}" rx="8" class="ln" stroke-width="1.4"/>`;
+  for(let y=0;y<N;y++)for(let x=0;x<N;x++)s+=G(g[y][x],x0+x*c+c/2,y0+y*c+c/2);
+  const hx=x0+2*c,hy=y0+3*c;
+  s+=`<rect x="${hx-1}" y="${hy-1}" width="${2*c+2}" height="${c+2}" rx="6" class="ln" stroke-width="1.6" stroke-dasharray="3 3"/><path d="M${hx+c/2} ${hy-4}q${c/2} -13 ${c} 0m-6 -5l6 5 1-7" class="ln" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>`;
+  const T=[[252,30,0],[220,82,12],[252,82,46],[286,82,9],[236,132,31],[268,132,12],[236,178,18]],E=[[0,1],[0,2],[0,3],[2,4],[2,5],[4,6]],best=[0,2,4,6];
+  for(const [a,b] of E)s+=`<line x1="${T[a][0]}" y1="${T[a][1]}" x2="${T[b][0]}" y2="${T[b][1]}" class="ln" stroke-width="${f(1+T[b][2]/12)}" stroke-linecap="round"/>`;
+  T.forEach((p,n)=>s+=`<circle cx="${p[0]}" cy="${p[1]}" r="6" class="${best.includes(n)?'ik':'pp'}" stroke="currentColor" stroke-width="1.8"/>`);
+  return s;
+ },
+ filter(){
+  let s=`<defs>${dots('pf-d',1.05,4.2)}${dots('pf-s',.9,7)}</defs>`;
+  const L=34,W=60,T=30,B=180,mid=L+W/2;
+  s+=`<rect x="${L}" y="${T}" width="${W}" height="52" class="ik"/><rect x="${L}" y="${T+52}" width="${W}" height="44" fill="url(#pf-d)"/><rect x="${L}" y="${T+96}" width="${W}" height="${B-T-96}" fill="url(#pf-s)"/>`;
+  s+=`<path d="M${L} ${T}V${B}A${W/2} 8 0 0 0 ${L+W} ${B}V${T}" class="ln" stroke-width="2"/><ellipse cx="${mid}" cy="${T}" rx="${W/2}" ry="8" class="pp" stroke="currentColor" stroke-width="2"/>`;
+  for(const y of [9,18])s+=`<path d="M${mid-7} ${y-4}l7 6 7-6" class="ln" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>`;
+  const X0=136,X1=306,Y0=170,Y1=36,sg=x=>1/(1+Math.exp(-(x-232)/12)),cv=[];
+  for(let x=X0;x<=X1;x+=2)cv.push([x,Y0-(Y0-Y1)*sg(x)]);
+  const Yt=Y0-(Y0-Y1)*.2,xc=232+12*Math.log(.25);
+  s+=`<path d="M${X0} ${Y0}L${pts(cv).replace(/ /g,'L')}L${X1} ${Y0}Z" fill="url(#pf-d)"/><path d="M${X0} ${Y1-6}V${Y0}H${X1+6}" class="ln" stroke-width="1.6"/>`;
+  s+=`<path d="M${pts(cv).replace(/ /g,'L')}" class="ln" stroke-width="2.6"/><line x1="${X0}" y1="${f(Yt)}" x2="${X1}" y2="${f(Yt)}" class="ln" stroke-width="1.4" stroke-dasharray="4 4"/>`;
+  s+=`<line x1="${f(xc)}" y1="${f(Yt)}" x2="${f(xc)}" y2="${Y0}" class="ln" stroke-width="1.4" stroke-dasharray="2 3"/><circle cx="${f(xc)}" cy="${f(Yt)}" r="5" class="pp" stroke="currentColor" stroke-width="2.4"/>`;
+  return s;
+ },
+ field(){
+  const c=27,h=20,x0=16,y0=14,gap=x=>x>6?14:x>2?7:0,m=(x,y)=>.5+.42*Math.sin(x*.72+y*.9+.6)*Math.cos(y*.55-x*.31);
+  let s='';
+  for(const [a,b] of [[0,2],[3,6],[7,9]])s+=`<rect x="${x0+a*c+gap(a)-3}" y="${y0-3}" width="${(b-a+1)*c+6}" height="${5*h+6}" rx="4" class="ln" stroke-width="1.3"/>`;
+  for(let y=0;y<5;y++)for(let x=0;x<10;x++)s+=`<circle cx="${f(x0+x*c+gap(x)+c/2)}" cy="${f(y0+y*h+h/2)}" r="${f(1.6+6.4*m(x,y))}" class="ik"/>`;
+  s+='<line x1="12" y1="132" x2="308" y2="132" class="ln" stroke-width="2.4"/>';
+  for(const x of [56,154,262])s+=`<path d="M${x} 138c-3.2 4.6-4.6 6.6-4.6 8.6a4.6 4.6 0 0 0 9.2 0c0-2-1.4-4-4.6-8.6z" class="ik"/>`;
+  [0,24,0,12,30,0,16].forEach((v,n)=>{const x=34+n*38;s+=v?`<rect x="${x}" y="${190-v}" width="24" height="${v}" rx="2" class="ik"/>`:`<rect x="${x}" y="187" width="24" height="3" class="ik5"/>`});
+  return s+'<line x1="22" y1="190.5" x2="300" y2="190.5" class="ln" stroke-width="1.2"/>';
+ }
+};
+for(const fg of document.querySelectorAll('.art')){
+ const sv=fg.querySelector('svg'),fn=ART[fg.dataset.art];
+ if(sv&&fn)sv.innerHTML=fn();
+ if(fg.dataset.img){const im=new Image();im.alt=fg.dataset.alt||'';im.decoding='async';im.onload=()=>fg.append(im);im.src=fg.dataset.img}
+}
+
+/* Village skyline on the contact band */
+const vil=document.getElementById('village');
+if(vil){const r=R(99);let s='',x=-20;while(x<1640){const w=46+r()*30,h=w*(.85+r()*.25);s+=`<path d="M${f(x)} 90C${f(x)} ${f(90-h*.55)} ${f(x+w*.36)} ${f(90-h*.93)} ${f(x+w/2)} ${f(90-h)}C${f(x+w*.64)} ${f(90-h*.93)} ${f(x+w)} ${f(90-h*.55)} ${f(x+w)} 90Z"/>`;x+=w*(.82+r()*.1)}vil.innerHTML=s}
+
+/* Copy email */
+for(const b of document.querySelectorAll('[data-copy]'))b.addEventListener('click',async()=>{
+ const t=b.textContent;
+ try{await navigator.clipboard.writeText(b.dataset.copy);b.textContent='Copied'}catch(e){b.textContent='Couldn’t copy'}
+ setTimeout(()=>{b.textContent=t},1800);
 });
-
-        </script>
-        <br><br>
-        <a id="as" href="Web.html">About Me</a>
-        <a id="as" href="Web.html">Purporses</a>
-        <a id="as" href="Web.html">Communication</a>
-        <br><br>
-        <button id="showFormButton">Mesaj Gönder</button>
-    </div>
-
-    <div id="div2">
-        <h2 style="color: #43a5cf;">About Me</h2>
-        <p id="icerik">Hello, I am Anakin Skywalker. I am a jedi knight.</p>
-    </div>
-
-    <script>
-        $(function () {
-            $("#div2").click(function () {
-                $("#icerik").slideToggle("slow");
-            });
-        });
-    </script>
-
-    <div id="div3">
-        <h2 style="color: #43a5cf;">Purporses</h2>
-        <p id="icerik2">My goal is to bring balance to the force.</p>
-    </div>
-
-    <script>
-        $(function () {
-            $("#div3").click(function () {
-                $("#icerik2").slideToggle("slow");
-            });
-        });
-    </script>
-
-    <div id="div4">
-        <h2 style="color: #43a5cf;">Communication</h2>
-        <p id="icerik3">You can find me on the Jedi Council.</p>
-    </div>
-
-    <script>
-        $(function () {
-            $("#div4").click(function () {
-                $("#icerik3").slideToggle("slow");
-            });
-        });
-    </script>
-
-    <div id="messageFormContainer">
-        <form id="messageForm">
-            <h2>Mesaj Gönder</h2>
-            <label for="name">Ad:</label>
-            <input type="text" id="name" name="name" required>
-            <br>
-            <label for="email">Email:</label>
-            <input type="email" id="email" name="email" required>
-            <br>
-            <label for="message">Mesaj:</label>
-            <textarea id="message" name="message" required></textarea>
-            <br>
-            <button type="submit">Gönder</button>
-        </form>
-    </div>
-
-    <h1 style="color: white; text-align: center; font-family:'Brush Script MT', 'Brush Script Std', 'cursive';">may the force be with you</h1>
-
-    <script>
-        $(document).ready(function () {
-        $('#showFormButton').click(function () {
-            $('#messageFormContainer').slideToggle();
-        });
-
-        $('#messageForm').on('submit', function (e) {
-            e.preventDefault(); 
-
-            const formData = {
-                name: $('#name').val(),
-                email: $('#email').val(),
-                message: $('#message').val(),
-            };
-
-            
-            $.ajax({
-                url: '/send-message', 
-                method: 'POST',
-                contentType: 'application/json',
-                data: JSON.stringify(formData),
-                success: function (response) {
-                    alert('Mesaj başarıyla gönderildi!');
-                    $('#messageFormContainer').slideUp();
-                },
-                error: function (error) {
-                    alert('Mesaj gönderilirken bir hata oluştu.');
-                },
-            });
-        });
-    });
-    </script>
-
+}
+</script>
 </body>
-
 </html>
