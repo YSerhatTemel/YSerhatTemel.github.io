@@ -7,79 +7,202 @@
 <meta name="description" content="Yusuf Serhat Temel builds simulations, digital twins and games in Python, C++ and Unity/C#, and is looking for an Erasmus+ traineeship from July 2027.">
 <meta property="og:title" content="Yusuf Serhat Temel">
 <meta property="og:description" content="Simulations, digital twins and games in Python, C++ and Unity/C#. Looking for an Erasmus+ traineeship from July 2027.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M3 30C3 18 12 6 16 2C20 6 29 18 29 30Z' fill='%23c8955a'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2306303a'/%3E%3Cpath d='M6 27C6 17 12 8 16 4.5C20 8 26 17 26 27Z' fill='%23fff5e0'/%3E%3Cpath d='M6 27C6 17 12 8 16 4.5C13.5 11 13 19 13.5 27Z' fill='%23e32059'/%3E%3C/svg%3E">
+<meta name="theme-color" id="bar" content="#7cc5bc">
+<script>try{const t=localStorage.getItem('time-of-day');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400..7&display=swap">
 <style>
-/* VOICE   personal portfolio as an illustrated poster: warm, exact, unhurried
-   IDEA    an isometric game map of the Harran plain: mud-brick beehive domes, a canal, cotton parcels
-   PICTURE full-width tile map at dawn under the name; click a dry parcel and water runs to it from the canal
-   COLOUR  white page; adobe leads (map, closing band); canal turquoise supports (links, Erasmus+); isot red marks the internship ask
-   TYPE    Archivo only: 125 width heavy for the name and headings (the flat, wide plain), 100 for text, 87.5 for dates and stacks
-   LAYOUT  laptop: name in the sky's top-left, map full-bleed beneath with domes rising right of the text; projects as art-left rows; phone: name, map strip, rows stacked */
+/* Handjet by Rosetta (SIL Open Font License 1.1, github.com/rosettatype/handjet), reduced to one dot shape and its weight axis */
+@font-face{font-family:Handjet;font-weight:100 900;font-display:block;src:url(data:font/woff2;base64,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) format('woff2')}
+@font-face{font-family:Handjet;font-weight:100 900;font-display:block;src:url(data:font/woff2;base64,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) format('woff2');unicode-range:U+100-130,U+132-24F,U+1E00-1EFF}
+</style>
+<style>
+/* IDEA    The Harran plain in infrared colours, the way satellites check crops: growing things are crimson, water is almost black.
+   COLOUR  crimson = whatever is alive or asked for (crops, links, the traineeship); petrol = water and ink; mint = sky and dry soil; ivory = mud-brick walls.
+   TYPE    Handjet for the name and headings, its letters set in round dots like bolls in a cotton row. Archivo for everything you read. */
 :root{color-scheme:light dark;
---bg:light-dark(#fff,#15120f);--ink:light-dark(#24190f,#efe6da);--mut:light-dark(#5e4f41,#bdae9c);--rule:light-dark(#eadfcf,#3a3128);
---water:light-dark(#0b6e79,#63c3cc);--isot:light-dark(#9b1d2e,#e66f7f);--on-isot:light-dark(#fff,#15120f);
---sand:light-dark(#f5e9d5,#241d17);--art:light-dark(#0b5f69,#86cdd3);--band:light-dark(#c8955a,#b5874f);
---sky1:light-dark(#76aad6,#070d18);--sky2:light-dark(#c3dbea,#15263f);--haze:light-dark(#f4dcbc,#2d3754);--sun:light-dark(#fff4de,#eee6d1);--stars:light-dark(transparent,rgba(255,255,255,.85));
---dry:light-dark(#d4a368,#6f5339);--dry2:light-dark(#c69157,#634a33);--wet:light-dark(#80573a,#3d2c1f);--cot:light-dark(#6f9140,#37532b);--cot2:light-dark(#628436,#304a26);
---boll:light-dark(#fffaf0,#cdc6b6);--can:light-dark(#1f8d99,#1e6a76);--road:light-dark(#edd9b5,#7a6853);--pl:light-dark(#f1e4ce,#8f806c);--edge:light-dark(rgba(110,70,30,.26),rgba(0,0,0,.38));
---w-lt:light-dark(#ebc993,#a8977f);--w-sh:light-dark(#bb844b,#584a3c);--d-lt:light-dark(#f3d6a5,#cbb99b);--d-sh:light-dark(#ad7740,#4f4235);--hole:light-dark(#5a3a1f,#f2c66c);--shade:light-dark(#6b4423,#000)}
+--paper:light-dark(#f4fbf6,#05222a);--ink:light-dark(#06303a,#e8f6ee);--mut:light-dark(#3a5c64,#9cc6c0);--rule:light-dark(#bfddd3,#1a4b53);
+--crim:light-dark(#d1164d,#ff6590);--on-crim:light-dark(#fff,#05222a);
+--mint:light-dark(#c5e8dd,#0a313a);
+--sky1:light-dark(#7cc5bc,#03141a);--sky2:light-dark(#e2f4e6,#115560);--sun:light-dark(#fff7de,#f1fae8);--star:light-dark(transparent,#dff7ee);
+--hill1:light-dark(#c3e5da,#15565f);--hill2:light-dark(#a5d5ca,#0f464f);--haze:light-dark(#cdeadd,#0f4850);
+--soil1:light-dark(#a9d0c5,#15474f);--soil2:light-dark(#99c5b9,#123f47);--soil3:light-dark(#b9dccf,#1a525b);--path:light-dark(#d8ecdf,#082a32);--fur:light-dark(rgba(6,48,58,.13),rgba(214,255,243,.08));--wet:light-dark(#47797d,#062028);
+--crop1:light-dark(#e2205a,#d31b54);--crop2:light-dark(#cf144b,#b81247);--crop3:light-dark(#f04077,#ea3f71);--face:light-dark(#8b0d37,#56072a);--boll:light-dark(#ffe1ea,#ffc3d3);
+--bank:light-dark(#f1f7e8,#4a8a88);--deep:light-dark(#5f938f,#0b3038);--water:light-dark(#0b4453,#021117);--glint:light-dark(#9fe3d8,#79dccd);--ditch:light-dark(#0b4453,#79dccd);
+--road:light-dark(#eaf4e4,#2b6467);
+--art-w:light-dark(#0b4453,#8fe6da);
+--w1:light-dark(#fff6e2,#eaf3e3);--w2:light-dark(#f7e8ce,#bcd4c7);--w3:light-dark(#9abbb1,#4a7f80);--w4:light-dark(#7ea69e,#35696c);--hole:light-dark(#06303a,#ffc588)}
 :root[data-theme=light]{color-scheme:light}
 :root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 [hidden]{display:none!important}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Archivo,system-ui,sans-serif;font-stretch:100%;overflow-x:clip}
-a{color:inherit;text-decoration-color:var(--water);text-decoration-thickness:2px;text-underline-offset:3px}
-a:hover{color:var(--water)}
-:focus-visible{outline:3px solid var(--water);outline-offset:3px;border-radius:4px}
-h1,h2,h3{font-stretch:125%;line-height:1.05;letter-spacing:-.02em;margin:0;text-wrap:balance}
-.band{padding:clamp(32px,4.4vw,60px) max(5vw,16px)}
-.wrap{max-width:1240px;margin-inline:auto}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 Archivo,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit;text-decoration-color:var(--crim);text-decoration-thickness:2px;text-underline-offset:4px}
+a:hover{color:var(--crim)}
+:focus-visible{outline:3px solid var(--crim);outline-offset:3px;border-radius:4px}
+h1,h2,h3{font-family:Handjet,Archivo,sans-serif;font-weight:760;line-height:.92;margin:0;text-wrap:balance}
+h2{font-size:clamp(46px,6vw,76px)}
+.wrap{max-width:calc(1240px + 2*max(5vw,16px));margin-inline:auto;padding-inline:max(5vw,16px)}
+.btn{font:inherit;font-size:16px;font-weight:620;display:inline-flex;align-items:center;gap:9px;min-height:46px;padding:0 18px;border:2px solid currentColor;border-radius:8px;color:inherit;background:none;text-decoration:none;cursor:pointer}
+.btn:hover{color:inherit;background:color-mix(in srgb,currentColor 11%,transparent)}
+.btn.pri{background:var(--crim);border-color:var(--crim);color:var(--on-crim)}
+.btn.pri:hover{background:color-mix(in srgb,var(--crim) 86%,var(--ink));color:var(--on-crim)}
+.acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+@media (max-width:899px){.acts{gap:8px}.acts .btn{padding-inline:14px}}
+@media (max-width:400px){.acts .btn{font-size:15px;padding-inline:13px}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+
+/* ---------- First screen ---------- */
+.skip{position:absolute;left:16px;top:-80px;z-index:9;background:var(--ink);color:var(--paper);padding:10px 14px;border-radius:8px;text-decoration:none}
+.skip:focus{top:12px;color:var(--paper)}
+.hero{position:relative;overflow:hidden;container-type:inline-size;background:linear-gradient(var(--sky1),var(--sky2) 74%)}
+.hero nav{position:relative;z-index:3;display:flex;flex-wrap:wrap;align-items:center;gap:0 26px;padding-top:12px;font-size:16px;font-weight:620}
+.hero nav a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}
+.hero nav a:hover{color:inherit;text-decoration:underline;text-decoration-color:var(--crim)}
+.mode{margin-left:auto;font:inherit;color:inherit;background:none;border:0;padding:0;min-width:44px;min-height:44px;display:inline-flex;align-items:center;justify-content:flex-end;gap:9px;cursor:pointer}
+.mode svg{width:22px;height:22px;fill:currentColor}
+.mode:hover span{text-decoration:underline;text-decoration-color:var(--crim);text-decoration-thickness:2px;text-underline-offset:4px}
+.intro{--s:min(100cqw/1600,.95px);position:relative;z-index:2;padding-top:clamp(4px,1.2cqw,20px);padding-bottom:calc(var(--s)*446);pointer-events:none}
+.intro>*{pointer-events:auto;width:fit-content}
+h1{font-size:min(14.1cqw,186px);line-height:.84;margin-left:-.018em;white-space:nowrap;font-weight:800}
+h1 span{animation:grow 1.5s cubic-bezier(.3,.9,.3,1) backwards}
+h1 span:nth-child(2){animation-delay:.14s}h1 span:nth-child(3){animation-delay:.28s}
+@keyframes grow{from{font-weight:140}}
+.lede{font-size:clamp(18px,1.55vw,21px);line-height:1.5;max-width:min(33em,51cqw);margin:20px 0 0;text-wrap:pretty}
+.ask{font-weight:660;max-width:min(36em,51cqw);margin:10px 0 0;text-wrap:pretty}
+.scene{--s:min(100cqw/1600,.95px);position:absolute;z-index:1;bottom:0;left:calc(50cqw - var(--s)*800);width:calc(var(--s)*1600);height:calc(var(--s)*760)}
+.scene svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible;-webkit-tap-highlight-color:transparent}
+.intro .acts{max-width:51cqw}
+@media (max-width:899px){
+ .lede,.ask,.intro .acts{max-width:36em}
+ .intro{padding-bottom:calc(.56px*640)}
+ .scene{--s:.56px;left:calc(55cqw - var(--s)*1210);bottom:calc(var(--s)*-104)}
+ #plain .st,.scene .flock{display:none}
+}
+@media (max-width:560px){.hero nav{gap:0 9px;font-size:clamp(13.5px,3.85vw,16px)}.mode span{display:none}}
+#sky{cursor:pointer}
+#sky .st{fill:var(--star)}
+#sky .cr{fill:light-dark(transparent,#d3e6cf)}
+#plain .top{transition:transform .8s cubic-bezier(.2,1.6,.4,1)}
+#plain .f,#plain .side{transition:fill .6s}
+#plain .c1 .f{fill:var(--soil1)}#plain .c2 .f{fill:var(--soil2)}#plain .c3 .f{fill:var(--soil3)}
+#plain .side{fill:transparent}
+#plain .fu,#plain .bo{pointer-events:none;transition:opacity .6s}
+#plain .bo{opacity:0}
+#plain .dry{cursor:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='34'%3E%3Cpath d='M14 2C9 10 4 15 4 21a10 10 0 0 0 20 0C24 15 19 10 14 2Z' fill='%23e32059' stroke='%23fff' stroke-width='2.5'/%3E%3C/svg%3E") 14 2,pointer}
+#plain .dry:hover .f{fill:var(--path)}
+#plain .wet .f{fill:var(--wet)}
+#plain .crop .top{transform:translateY(-7px)}
+#plain .crop .side{fill:var(--face)}#plain .crop .fu{opacity:0}#plain .crop .bo{opacity:1}
+#plain .crop.c1 .f{fill:var(--crop1)}#plain .crop.c2 .f{fill:var(--crop2)}#plain .crop.c3 .f{fill:var(--crop3)}
+#ditches line{stroke:var(--ditch);stroke-width:3.4;stroke-linecap:round;stroke-dasharray:1 3;pointer-events:none;animation:flow var(--d,.12s) linear backwards}
+@keyframes flow{from{stroke-dashoffset:1;opacity:0}1%{opacity:1}}
+/* Moving things sit on their own layers, so the map itself is never repainted */
+.canal{position:absolute;inset:0;pointer-events:none}
+.canal svg{fill:none;stroke:var(--glint);stroke-width:2.6;stroke-linecap:round;will-change:transform;animation:drift 11s linear infinite}
+@keyframes drift{to{transform:translate(calc(var(--s)*-198),calc(var(--s)*99))}}
+.scene .flock{pointer-events:none;fill:var(--ink);will-change:transform;animation:glide 70s linear infinite}
+@keyframes glide{0%{transform:translate(0,calc(var(--s)*34));opacity:0}3%,95%{opacity:1}to{transform:translate(calc(var(--s)*1000),calc(var(--s)*-60));opacity:0}}
+.scene.off *{animation-play-state:paused}
+::view-transition-old(root),::view-transition-new(root){animation:none;mix-blend-mode:normal}
+::view-transition-new(root){animation:spread .9s cubic-bezier(.45,0,.2,1)}
+@keyframes spread{from{clip-path:circle(0 at var(--x) var(--y))}to{clip-path:circle(150vmax at var(--x) var(--y))}}
+.cap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 24px;padding-block:14px;font-size:15px;line-height:1.5;color:var(--mut)}
+.cap p{margin:0;flex:1 1 22em;max-width:58em}
+.cap .btn{font-size:15px;min-height:44px;color:var(--ink)}
+.cap .btn svg{width:13px;height:17px;fill:var(--crim)}
+
+/* ---------- Projects ---------- */
+main{container-type:inline-size;--edge:max(5cqw,16px,calc((100cqw - 1240px)/2))}
+.head{padding-block:clamp(44px,6cqw,84px) clamp(20px,2.6cqw,34px)}
+.proj{display:grid}
+.art{margin:0;position:relative;overflow:hidden;min-height:clamp(270px,66cqw,430px)}
+.art svg,.art img{position:absolute;inset:0;width:100%;height:100%;display:block}
+.art svg{overflow:visible}
+.art img{object-fit:cover}
+.a-filter{background:light-dark(#0b4453,#0b3742)}.a-field{background:light-dark(#a9d9cd,#17515a)}.a-match{background:light-dark(#d1164d,#a80f40)}
+.txt{align-self:center;padding:clamp(26px,3.6cqw,52px) var(--edge)}
+.txt h3{font-size:clamp(40px,4.3cqw,56px)}
+.meta{margin:12px 0 0;font-size:15px;line-height:1.5;color:var(--mut);max-width:40em}
+.txt>p:not(.meta){margin:14px 0 0;max-width:38em}
+.links a{display:inline-flex;align-items:center;min-height:44px;font-weight:660}
+@container (min-width:860px){
+ .proj{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}
+ .proj.flip{grid-template-columns:minmax(0,5fr) minmax(0,7fr)}
+ .proj.flip .art{order:2}
+ .art{min-height:clamp(440px,38cqw,600px)}
+ .txt{padding-left:clamp(28px,4cqw,64px)}
+ .flip .txt{padding-left:var(--edge);padding-right:clamp(28px,4cqw,64px)}
+}
+.also{margin:0;padding-block:clamp(24px,3cqw,38px) 0;color:var(--mut)}
+.also span{display:block;max-width:62em}
+
+/* ---------- Education ---------- */
+.years{display:grid;gap:clamp(20px,3cqw,48px);padding-block:clamp(48px,6.4cqw,92px) clamp(34px,4.4cqw,58px)}
+.years .head{padding:0}
+.years .note{margin:14px 0 0;color:var(--mut);max-width:19em;text-wrap:pretty}
+.months{--p:calc((100cqw - 2*var(--edge) - 46px)/12);display:grid;grid-template-columns:46px repeat(12,minmax(0,1fr));align-items:center;row-gap:clamp(3px,.6cqw,8px);font:600 17px/1 Handjet,Archivo,sans-serif;letter-spacing:.02em}
+.months b{font:inherit;font-size:20px;font-weight:700}
+.months i{font-style:normal;text-align:center;color:var(--mut);padding-bottom:8px}
+.months .d{aspect-ratio:1;background:radial-gradient(circle closest-side,var(--home) 68%,transparent 71%)}
+.months{--home:light-dark(#8cbfb2,#2b6f76)}
+.run{position:relative;display:grid;place-items:center;height:var(--p);color:var(--on);font-weight:700;font-size:clamp(17px,2.3cqw,25px);white-space:nowrap}
+.run::before,.run::after{content:"";position:absolute;inset:0;background:radial-gradient(circle closest-side,var(--c) 96%,transparent) 0 0/calc(100%/var(--n)) 100%}
+.run::after{inset:0 calc(var(--p)/2);background-size:calc(100%/(var(--n) - 1)) 100%}
+.run span{position:relative;z-index:1}
+.away{--c:light-dark(#0b4453,#79dccd);--on:light-dark(#f4fbf6,#05222a)}
+.slot::before{background:radial-gradient(circle closest-side,transparent 60%,var(--crim) 63% 90%,transparent 93%) 0 0/calc(100%/var(--n)) 100%}
+.slot::after{content:none}
+.lab{font-weight:700;font-size:clamp(17px,2.3cqw,25px);white-space:nowrap}
+.lab.end{text-align:right;padding-right:.5em}
+.lab.ask-c{color:var(--crim);padding-left:.4em}
+@container (min-width:860px){
+ .years{grid-template-columns:minmax(0,4fr) minmax(0,8fr)}
+ .months{--p:calc(((100cqw - 2*var(--edge) - clamp(20px,3cqw,48px))*8/12 - 64px)/12);grid-template-columns:64px repeat(12,minmax(0,1fr))}
+ .months b{font-size:26px}.months i{font-size:20px}
+}
+.edu{display:grid;gap:26px clamp(24px,3.4cqw,52px);padding-bottom:clamp(44px,6cqw,84px)}
+@container (min-width:820px){.edu{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.edu h3{font-size:clamp(28px,2.7cqw,34px);line-height:.98}
+.edu p{margin:10px 0 0}
+.edu .meta{margin-top:8px}
+
+/* ---------- Skills ---------- */
+.skills{background:var(--mint);padding-bottom:clamp(130px,16cqw,250px)}
+.skills dl{margin:0;display:grid}
+.skills dt{font-size:16px;font-weight:660;padding-top:18px;border-top:2px solid var(--rule)}
+.skills dd{margin:0;padding:4px 0 20px;font:680 clamp(27px,3cqw,38px)/1.12 Handjet,Archivo,sans-serif;text-wrap:pretty}
+.skills dt{border-color:light-dark(rgba(6,48,58,.22),rgba(232,246,238,.18))}
+@container (min-width:860px){.skills dl{grid-template-columns:minmax(0,3fr) minmax(0,9fr)}.skills dt{padding-top:22px}.skills dd{padding:16px 0 20px;border-top:2px solid light-dark(rgba(6,48,58,.22),rgba(232,246,238,.18))}}
+
+/* ---------- Contact ---------- */
+.contact{position:relative;container-type:inline-size;background:light-dark(#d1164d,#b91247);color:#fff;padding-block:clamp(52px,6vw,96px) clamp(48px,6vw,84px)}
+.contact a:hover{color:#fff}
+.contact a{text-decoration-color:#ffc3d3}
+.contact :focus-visible{outline-color:#fff}
+.contact::before{content:"";position:absolute;inset:0;background:radial-gradient(circle,#ffc3d3 2.3px,transparent 2.8px) 0 0/36px 18px,radial-gradient(circle,#ffc3d3 2.3px,transparent 2.8px) 18px 9px/36px 18px;opacity:.55;-webkit-mask-image:linear-gradient(100deg,transparent 62%,#000 95%);mask-image:linear-gradient(100deg,transparent 62%,#000 95%)}
+.contact .wrap{position:relative}
+.skyline{position:absolute;left:0;bottom:calc(100% - clamp(22px,2.7vw,46px));width:100%;height:clamp(130px,15vw,250px);display:block}
+.contact p{max-width:40em;margin:18px 0 0}
+.contact .mail{max-width:none;margin-top:clamp(22px,3vw,40px);font:760 min(10.7cqw,118px)/.95 Handjet,Archivo,sans-serif;letter-spacing:-.005em}
+.mail a{text-decoration-thickness:.05em;text-underline-offset:.12em}
+.foot{background:light-dark(#06303a,#031a20);color:#cfe9e2;font-size:15px;padding-block:20px}
+@media (max-width:720px){.contact::before{-webkit-mask-image:linear-gradient(170deg,transparent 60%,#000);mask-image:linear-gradient(170deg,transparent 60%,#000);opacity:.4}}
 </style>
 </head>
 <body>
 <a class="skip" href="#tools">Skip to projects</a>
 
-<style>
-.skip{position:absolute;left:16px;top:-80px;z-index:9;background:var(--ink);color:var(--bg);padding:10px 14px;border-radius:8px;text-decoration:none}
-.skip:focus{top:12px;color:var(--bg)}
-.hero{position:relative;overflow:hidden;container-type:inline-size;--h:clamp(380px,37.5cqw,640px);--s:min(100cqw / 1600,var(--h) / 600);
-background:radial-gradient(1.6px 1.6px at 62% 14%,var(--stars),transparent),radial-gradient(1.2px 1.2px at 71% 31%,var(--stars),transparent),radial-gradient(1.4px 1.4px at 84% 9%,var(--stars),transparent),radial-gradient(1.1px 1.1px at 93% 24%,var(--stars),transparent),radial-gradient(1.3px 1.3px at 55% 38%,var(--stars),transparent),radial-gradient(1.2px 1.2px at 77% 46%,var(--stars),transparent),radial-gradient(1.5px 1.5px at 4% 6%,var(--stars),transparent),linear-gradient(var(--sky1),var(--sky2))}
-.nav{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:0 24px;padding:10px max(5vw,16px) 0;font-size:15px;font-weight:600;max-width:calc(1240px + 2 * max(5vw,16px));margin-inline:auto}
-.nav a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}
-.nav a:hover{text-decoration:underline;text-decoration-color:var(--water)}
-.intro{position:relative;z-index:1;padding:4px max(5vw,16px) 12px;max-width:calc(1240px + 2 * max(5vw,16px));margin-inline:auto}
-h1{font-size:clamp(30px,8.6vw,96px);font-weight:820;max-width:11em}
-.lede{font-size:clamp(18px,1.55vw,21px);line-height:1.5;max-width:35em;margin:18px 0 0}
-.ask{font-weight:650;max-width:35em;margin:10px 0 0}
-.acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
-.btn{font:inherit;font-size:16px;font-weight:600;display:inline-flex;align-items:center;min-height:46px;padding:0 18px;border-radius:999px;border:2px solid currentColor;color:inherit;background:transparent;text-decoration:none;cursor:pointer}
-.btn:hover{color:inherit;background:color-mix(in srgb,currentColor 9%,transparent)}
-.btn.pri{background:var(--isot);border-color:var(--isot);color:var(--on-isot)}
-.btn.pri:hover{background:color-mix(in srgb,var(--isot) 84%,#000);color:var(--on-isot)}
-.plain{display:block;width:100%;height:clamp(210px,46cqw,300px);margin-top:6px;-webkit-tap-highlight-color:transparent}
-@media (min-width:900px){.intro{padding-bottom:calc(var(--s) * 132)}.plain{height:var(--h);margin-top:calc(var(--s) * 350 - var(--h))}}
-#plain .t{stroke:var(--edge);stroke-width:1;stroke-linejoin:round;transition:fill .7s}
-#plain .dry{fill:var(--dry);cursor:pointer}#plain .dry.s2{fill:var(--dry2)}#plain .dry:hover{fill:var(--wet)}
-#plain .wet{fill:var(--wet)}#plain .cot{fill:var(--cot)}#plain .cot.s2{fill:var(--cot2)}#plain .can{fill:var(--can)}#plain .road{fill:var(--road)}#plain .pl{fill:var(--pl)}
-#plain .x{fill:none;pointer-events:none}#plain .x-dry,#plain .x-wet{fill:url(#fur)}#plain .x-cot{fill:url(#dot)}#plain .x-can{fill:url(#rip)}
-#plain .fu{fill:var(--shade);fill-opacity:.15}#plain .bo{fill:var(--boll);fill-opacity:.9}#plain .ri{fill:none;stroke:#fff;stroke-opacity:.4;stroke-width:1.7;stroke-linecap:round}
-#plain .h0{stop-color:var(--haze);stop-opacity:.93}#plain .h1{stop-color:var(--haze);stop-opacity:0}#plain .g0{stop-color:var(--d-sh)}#plain .g1{stop-color:var(--d-lt)}
-#plain .gr{fill:var(--haze)}#plain .su{fill:var(--sun)}#plain .sg{fill:url(#sgl)}#plain .s0{stop-color:var(--sun);stop-opacity:.75}#plain .s1{stop-color:var(--sun);stop-opacity:0}#plain .sh{fill:var(--shade);opacity:.14}#plain .bc{fill:none;stroke:var(--d-sh);stroke-opacity:.38;stroke-width:1.3}
-#plain .wl{fill:var(--w-sh)}#plain .wr{fill:var(--w-lt)}#plain .wt{fill:var(--pl)}#plain .dm{fill:url(#dg);stroke:var(--edge)}#plain .dl{fill:none;stroke:var(--d-lt);stroke-width:2.2}#plain .ho{fill:var(--hole)}
-#plain .wl,#plain .wr,#plain .wt{stroke:var(--edge);stroke-linejoin:round}
-.cap{margin:0 auto;padding:10px max(5vw,16px) 0;font-size:14px;color:var(--mut);max-width:calc(1240px + 2 * max(5vw,16px))}
-</style>
 <header class="hero" id="top">
-  <nav class="nav" aria-label="Sections">
+  <nav class="wrap" aria-label="Sections">
     <a href="#tools">Simulations</a><a href="#games">Games</a><a href="#education">Education</a><a href="#contact">Contact</a>
+    <button class="mode" type="button" id="mode"><svg viewBox="0 0 24 24" aria-hidden="true"><path d=""/></svg><span>Day or night</span></button>
   </nav>
-  <div class="intro">
-    <h1>Yusuf Serhat Temel</h1>
+  <div class="intro wrap">
+    <h1><span>Yusuf</span> <span>Serhat</span> <span>Temel</span></h1>
     <p class="lede">I build simulations, digital twins and games in Python, C++ and Unity/C#. I’m a fourth-year Computer Engineering student at Harran University in Şanlıurfa, Türkiye, and spent Erasmus+ semesters in Kraków and Castelo Branco.</p>
     <p class="ask">Looking for an Erasmus+ traineeship from July 2027, in a research group (digital twins, data assimilation) or a game studio (gameplay, tools, AI).</p>
     <div class="acts">
@@ -90,153 +213,98 @@ h1{font-size:clamp(30px,8.6vw,96px);font-weight:820;max-width:11em}
       <a class="btn" href="cv.pdf" hidden>CV (PDF)</a>
     </div>
   </div>
-  <svg class="plain" id="plain" viewBox="0 0 1600 600" preserveAspectRatio="xMidYMax slice" aria-hidden="true"></svg>
+  <div class="scene" aria-hidden="true">
+    <svg id="plain" viewBox="0 0 1600 760"></svg>
+    <div class="canal" id="canal"><svg id="waves" viewBox="0 0 1600 760"></svg></div>
+    <svg class="flock" id="flock" viewBox="0 0 1600 760"></svg>
+  </div>
 </header>
-<p class="cap">The Harran plain in Şanlıurfa, drawn as a tile map. Click a dry field to water it.</p>
+<div class="cap wrap">
+  <p>The Harran plain in Şanlıurfa, in the infrared colours satellites use to check crops: healthy plants show up red. Click a dry field to water it, or the <span id="orb">sun</span> to change the time of day.</p>
+  <button class="btn" type="button" id="irrigate"><svg viewBox="0 0 13 17" aria-hidden="true"><path d="M6.5 0C4 4.3 0 7.4 0 10.7a6.5 6.3 0 0 0 13 0C13 7.4 9 4.3 6.5 0Z"/></svg>Water a field</button>
+</div>
 
-<style>
-.sec h2{font-size:clamp(30px,4.2vw,46px);font-weight:780;margin-bottom:clamp(14px,2vw,24px)}
-.proj{display:grid;gap:clamp(16px,3vw,44px);align-items:center;padding-block:clamp(20px,2.6vw,32px);border-top:1px solid var(--rule)}
-@media (min-width:720px){.proj{grid-template-columns:minmax(0,5fr) minmax(0,7fr)}}
-.art{margin:0;position:relative;aspect-ratio:16/10;background:var(--sand);color:var(--art);border-radius:6px;overflow:hidden}
-.art svg,.art img{position:absolute;inset:0;width:100%;height:100%;display:block}
-.art img{object-fit:cover}
-.art .pp{fill:var(--sand)}.art .ik{fill:currentColor}.art .ik5{fill:currentColor;fill-opacity:.55}.art .ln{fill:none;stroke:currentColor}.art .ps{stroke:var(--sand)}
-.proj h3{font-size:clamp(22px,2.3vw,28px);font-weight:760}
-.meta{margin:6px 0 0;font-size:15px;font-stretch:87.5%;color:var(--mut)}
-.txt>p:not(.meta){margin:12px 0 0;max-width:38em}
-.links{display:flex;flex-wrap:wrap;gap:4px 20px;font-weight:600}
-.links a{display:inline-flex;align-items:center;min-height:44px}
-.also{border-top:1px solid var(--rule);padding-top:20px;margin:0;color:var(--mut);max-width:62em}
-</style>
 <main>
-<section class="band sec" id="tools" aria-labelledby="h-tools">
- <div class="wrap">
-  <h2 id="h-tools">Simulations and tools</h2>
+<section id="tools" aria-labelledby="h-tools">
+ <h2 class="head wrap" id="h-tools">Simulations and tools</h2>
 
-  <article class="proj">
-   <figure class="art" data-art="filter" data-img="" data-alt=""><svg viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true"></svg></figure>
-   <div class="txt">
-    <h3>PFAS-Sentinel</h3>
-    <p class="meta">Physics-based digital twin in Python and TypeScript/React. Entry for the Xylem Global Student Innovation Challenge 2026</p>
-    <p>Forecasts when a water-treatment filter will start letting PFAS, the “forever chemicals”, through. The model is tested against three public measured datasets, and every figure is regenerated by scripts and checked in continuous integration.</p>
-    <p class="links"><a href="https://yserhattemel.github.io/pfas-sentinel">Open the web demo</a></p>
-   </div>
-  </article>
-
-  <article class="proj">
-   <figure class="art" data-art="field" data-img="" data-alt=""><svg viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true"></svg></figure>
-   <div class="txt">
-    <h3>Damla</h3>
-    <p class="meta">Irrigation planner with a data-assimilating digital twin, Python</p>
-    <p>Each day, soil sensor readings correct a simulation of the farm (ensemble Kalman filter), and a planner (mixed-integer linear programming) schedules the next seven days of irrigation. In a 30-season synthetic test on a virtual farm with Şanlıurfa weather, it came within 2% of a planner that knows the farm’s true parameters, in both water use and yield.</p>
-    <p>58 automated tests, a Flask REST and server-sent events API, and a mobile dashboard.</p>
-    <p class="links"><a href="https://github.com/YSerhatTemel/Damla">Read the code on GitHub</a></p>
-   </div>
-  </article>
-
-  <p class="also">Also: a <a href="https://github.com/YSerhatTemel/Course-Registration-System-Cpp">course registration system in C++</a> that plans ECTS loads with 0/1 knapsack and campus routes with Dijkstra’s algorithm, and a mobile fitness tracker (MVC, SQLite).</p>
- </div>
-</section>
-
-<section class="band sec" id="games" aria-labelledby="h-games">
- <div class="wrap">
-  <h2 id="h-games">Games</h2>
-
-  <article class="proj">
-   <figure class="art" data-art="match" data-img="" data-alt=""><svg viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true"></svg></figure>
-   <div class="txt">
-    <h3>Kâhin</h3>
-    <p class="meta">AI playtesting for match-3 levels, C# and Unity. Graduation project proposal</p>
-    <p>Planned design: a deterministic match-3 simulation shared by the game and a headless runner, so that thousands of games can run without the engine. Random, greedy and Monte Carlo tree search agents would play each level, and their results would estimate how hard the level will feel to players.</p>
-   </div>
-  </article>
- </div>
-</section>
-
-<style>
-.tl{margin:4px 0 clamp(26px,3.4vw,40px)}
-.tl-row{position:relative;height:24px;font-size:14px;font-weight:650;font-stretch:87.5%}
-.tl-row span{position:absolute;top:0;white-space:nowrap}
-.tl-bar{position:relative;height:30px;border-radius:5px;background:var(--rule);overflow:hidden;margin:4px 0}
-.seg{position:absolute;top:0;bottom:0}
-.home{background:var(--band)}.away{background:var(--water)}
-.next{background:repeating-linear-gradient(135deg,var(--isot) 0 5px,transparent 5px 10px);box-shadow:inset 0 0 0 2px var(--isot)}
-.c-away{color:var(--water)}.c-next{color:var(--isot)}
-.yrs{height:22px;font-size:13px;font-weight:500;color:var(--mut)}
-.yrs span{border-left:1px solid var(--mut);padding-left:5px;height:22px;line-height:24px;top:-4px}
-.edu{display:grid;gap:22px 40px}
-@media (min-width:820px){.edu{grid-template-columns:repeat(3,minmax(0,1fr))}}
-.edu h3{font-size:20px;font-weight:720;font-stretch:112.5%;letter-spacing:-.01em}
-.key{display:inline-block;width:14px;height:14px;border-radius:3px;margin-right:9px;vertical-align:-1px}
-.when{margin:6px 0 0;font-size:15px;font-stretch:87.5%;color:var(--mut)}
-.edu p:not(.when){margin:8px 0 0}
-.skills{display:grid;gap:18px 40px;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr))}
-.skills h3{font-size:17px;font-weight:720;font-stretch:100%;letter-spacing:0}
-.skills p{margin:6px 0 0;color:var(--mut)}
-</style>
-<section class="band sec" id="education" aria-labelledby="h-edu">
- <div class="wrap">
-  <h2 id="h-edu">Education</h2>
-  <div class="tl" role="img" aria-label="Timeline from September 2023 to autumn 2027: Harran University, interrupted by Erasmus+ semesters in Kraków (March to July 2025) and Castelo Branco (February to July 2026), followed by the planned traineeship from July 2027.">
-   <div class="tl-row"><span class="c-away" style="left:36.73%">Kraków</span><span class="c-away" style="left:59.18%">Castelo Branco</span></div>
-   <div class="tl-bar">
-    <span class="seg home" style="left:0;width:36.73%"></span>
-    <span class="seg away" style="left:36.73%;width:10.21%"></span>
-    <span class="seg home" style="left:46.94%;width:12.24%"></span>
-    <span class="seg away" style="left:59.18%;width:12.25%"></span>
-    <span class="seg home" style="left:71.43%;width:22.45%"></span>
-    <span class="seg next" style="left:93.88%;width:6.12%"></span>
-   </div>
-   <div class="tl-row"><span style="left:0">Harran University</span><span class="c-next" style="right:0">Traineeship</span></div>
-   <div class="tl-row yrs"><span style="left:8.16%">2024</span><span style="left:32.65%">2025</span><span style="left:57.14%">2026</span><span style="left:81.63%">2027</span></div>
+ <article class="proj">
+  <figure class="art a-filter" data-art="filter" data-img="" data-alt=""><svg viewBox="0 0 720 480" aria-hidden="true"></svg></figure>
+  <div class="txt">
+   <h3>PFAS-Sentinel</h3>
+   <p class="meta">Physics-based digital twin in Python and TypeScript/React. Entry for the Xylem Global Student Innovation Challenge 2026</p>
+   <p>Forecasts when a water-treatment filter will start letting PFAS, the “forever chemicals”, through. The model is tested against three public measured datasets, and every figure is regenerated by scripts and checked in continuous integration.</p>
+   <p class="links"><a href="https://yserhattemel.github.io/pfas-sentinel">Open the web demo</a></p>
   </div>
-  <div class="edu">
-   <div>
-    <h3><span class="key home" aria-hidden="true"></span>Harran University</h3>
-    <p class="when">Şanlıurfa, Türkiye. Sep 2023 to 2027 (expected)</p>
-    <p>B.Sc. Computer Engineering, fourth year. Top grades (AA) in Data Structures, Programming Languages, Systems Programming, Numerical Analysis and Web Programming.</p>
-   </div>
-   <div>
-    <h3><span class="key away" aria-hidden="true"></span>AGH University of Krakow</h3>
-    <p class="when">Poland. Erasmus+ semester, Mar to Jul 2025</p>
-    <p>Taught in English. 5.0 of 5.0 in Python for Data Science, Numerical Methods for Data Science, Microprocessor Technology and Programming Languages.</p>
-   </div>
-   <div>
-    <h3><span class="key away" aria-hidden="true"></span>Polytechnic Institute of Castelo Branco</h3>
-    <p class="when">Portugal. Erasmus+ semester, Feb to Jul 2026, 37 ECTS</p>
-    <p>Game Development, Artificial Intelligence (16/20) and Systems Programming (19/20, the highest grade in a class of 14).</p>
-   </div>
+ </article>
+
+ <article class="proj flip">
+  <figure class="art a-field" data-art="field" data-img="" data-alt=""><svg viewBox="0 0 720 480" aria-hidden="true"></svg></figure>
+  <div class="txt">
+   <h3>Damla</h3>
+   <p class="meta">Irrigation planner with a data-assimilating digital twin, Python</p>
+   <p>Each day, soil sensor readings correct a simulation of the farm (ensemble Kalman filter), and a planner (mixed-integer linear programming) schedules the next seven days of irrigation. In a 30-season synthetic test on a virtual farm with Şanlıurfa weather, it came within 2% of a planner that knows the farm’s true parameters, in both water use and yield.</p>
+   <p>58 automated tests, a Flask REST and server-sent events API, and a mobile dashboard.</p>
+   <p class="links"><a href="https://github.com/YSerhatTemel/Damla">Read the code on GitHub</a></p>
+  </div>
+ </article>
+
+ <p class="also wrap"><span>Also: a <a href="https://github.com/YSerhatTemel/Course-Registration-System-Cpp">course registration system in C++</a> that plans ECTS loads with 0/1 knapsack and campus routes with Dijkstra’s algorithm, and a mobile fitness tracker (MVC, SQLite).</span></p>
+</section>
+
+<section id="games" aria-labelledby="h-games">
+ <h2 class="head wrap" id="h-games">Games</h2>
+
+ <article class="proj">
+  <figure class="art a-match" data-art="match" data-img="" data-alt=""><svg viewBox="0 0 720 480" aria-hidden="true"></svg></figure>
+  <div class="txt">
+   <h3>Kâhin</h3>
+   <p class="meta">AI playtesting for match-3 levels, C# and Unity. Graduation project proposal</p>
+   <p>Planned design: a deterministic match-3 simulation shared by the game and a headless runner, so that thousands of games can run without the engine. Random, greedy and Monte Carlo tree search agents would play each level, and their results would estimate how hard the level will feel to players.</p>
+  </div>
+ </article>
+</section>
+
+<section id="education" aria-labelledby="h-edu">
+ <div class="years wrap">
+  <div class="head">
+   <h2 id="h-edu">Education</h2>
+   <p class="note">One dot is one month. The open rings are the traineeship I’m looking for.</p>
+  </div>
+  <div class="months" id="months" role="img" aria-label="Timeline from September 2023 to autumn 2027: Harran University, interrupted by Erasmus+ semesters in Kraków (March to July 2025) and Castelo Branco (February to July 2026), followed by the planned traineeship from July 2027."></div>
+ </div>
+ <div class="edu wrap">
+  <div>
+   <h3>Harran University</h3>
+   <p class="meta">Şanlıurfa, Türkiye. Sep 2023 to 2027 (expected)</p>
+   <p>B.Sc. Computer Engineering, fourth year. Top grades (AA) in Data Structures, Programming Languages, Systems Programming, Numerical Analysis and Web Programming.</p>
+  </div>
+  <div>
+   <h3>AGH University of Krakow</h3>
+   <p class="meta">Poland. Erasmus+ semester, Mar to Jul 2025</p>
+   <p>Taught in English. 5.0 of 5.0 in Python for Data Science, Numerical Methods for Data Science, Microprocessor Technology and Programming Languages.</p>
+  </div>
+  <div>
+   <h3>Polytechnic Institute of Castelo Branco</h3>
+   <p class="meta">Portugal. Erasmus+ semester, Feb to Jul 2026, 37&nbsp;ECTS</p>
+   <p>Game Development, Artificial Intelligence (16/20) and Systems Programming (19/20, the highest grade in a class of 14).</p>
   </div>
  </div>
 </section>
 
-<section class="band sec" id="skills" aria-labelledby="h-skills">
- <div class="wrap">
-  <h2 id="h-skills">Skills</h2>
-  <div class="skills">
-   <div><h3>Programming</h3><p>C#, C, C++, Python, JavaScript and TypeScript, SQL</p></div>
-   <div><h3>Game development</h3><p>Unity, WebGL, procedural sound effects, Bosca Ceoil</p></div>
-   <div><h3>Engineering practice</h3><p>Git and GitHub, continuous integration, automated testing with pytest, Visual Studio, VS Code</p></div>
-   <div><h3>Languages</h3><p>Turkish (native), English (B2)</p></div>
-  </div>
- </div>
+<section class="skills" id="skills" aria-labelledby="h-skills">
+ <h2 class="head wrap" id="h-skills">Skills</h2>
+ <dl class="wrap">
+  <dt>Programming</dt><dd>C#, C, C++, Python, JavaScript and TypeScript, SQL</dd>
+  <dt>Game development</dt><dd>Unity, WebGL, procedural sound effects, Bosca Ceoil</dd>
+  <dt>Engineering practice</dt><dd>Git and GitHub, continuous integration, automated testing with pytest, Visual Studio, VS Code</dd>
+  <dt>Languages</dt><dd>Turkish (native), English (B2)</dd>
+ </dl>
 </section>
 </main>
 
-<style>
-.contact{position:relative;background:var(--band);color:#24190f;margin-top:clamp(44px,5.5vw,78px)}
-.contact a{color:#24190f;text-decoration-color:#24190f}
-.contact :focus-visible{outline-color:#24190f}
-.village{position:absolute;left:0;bottom:100%;width:100%;height:clamp(40px,5vw,72px);display:block;fill:var(--band)}
-.contact h2{font-size:clamp(30px,4.2vw,46px);font-weight:780}
-.contact p{max-width:40em;margin:16px 0 0}
-.mail{font-size:clamp(20px,4.6vw,50px);font-weight:780;font-stretch:112.5%;letter-spacing:-.02em;line-height:1.1}
-.mail a{text-decoration-thickness:3px}
-.foot{padding:20px max(5vw,16px) 28px;font-size:14px;color:#3b2c1d;background:var(--band);border-top:1px solid rgba(36,25,15,.18)}
-</style>
-<section class="band contact" id="contact" aria-labelledby="h-contact">
- <svg class="village" id="village" viewBox="0 0 1600 90" preserveAspectRatio="xMidYMax slice" aria-hidden="true"></svg>
+<section class="contact" id="contact" aria-labelledby="h-contact">
+ <svg class="skyline" id="skyline" viewBox="0 0 1600 240" preserveAspectRatio="xMidYMax slice" aria-hidden="true"></svg>
  <div class="wrap">
   <h2 id="h-contact">Contact</h2>
   <p>I’m looking for an on-site traineeship of two to three months, starting in July 2027, in a research group or a game studio. An Erasmus+ traineeship grant through my university can fund it, so the main cost to the host is mentoring.</p>
@@ -253,133 +321,273 @@ h1{font-size:clamp(30px,8.6vw,96px);font-weight:820;max-width:11em}
 
 <script>
 {
-const R=s=>()=>(s=s*16807%2147483647)/2147483647;
-const f=n=>Math.round(n*10)/10;
-const pts=a=>a.map(p=>f(p[0])+','+f(p[1])).join(' ');
-const poly=(a,at)=>`<polygon points="${pts(a)}" ${at}/>`;
-const calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const seeded=s=>()=>(s=s*16807%2147483647)/2147483647;
+const r1=v=>Math.round(v*10)/10;
+const pts=a=>a.map(p=>r1(p[0])+' '+r1(p[1])).join(' ');
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const $=id=>document.getElementById(id);
 
-/* Hero: the Harran plain as an isometric tile map */
-const map=document.getElementById('plain');
-if(map){
- const TW=112,TH=56,HZ=250,CX=800,IC=-1,JR=-1,rnd=R(4242);
- const P=(i,j)=>[CX+(i-j)*TW/2,HZ+(i+j)*TH/2];
- const HOUSES=[[1,1],[2,0],[2,1],[3,0],[3,1],[4,0],[5,0]];
- const isHouse=(i,j)=>HOUSES.some(h=>h[0]===i&&h[1]===j);
- const tiles=new Map();
- for(let d=0;d<=13;d++)for(let k=-38;k<=38;k++){
-  if((k&1)!==(d&1))continue;
-  const i=(d+k)/2,j=(d-k)/2;let t;
-  if(i===IC)t='can';else if(j===JR)t='road';else if(isHouse(i,j))t='pl';
-  else{const di=Math.abs(i-IC),p=di<=2?.9:di<=4?.42:.14;t=rnd()<p?'cot':'dry'}
-  tiles.set(i+','+j,{i,j,t,s2:rnd()<.45?' s2':''});
- }
- let g=`<defs>
- <linearGradient id="hg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" class="h0"/><stop offset="1" class="h1"/></linearGradient>
- <linearGradient id="hf" x1="0" y1="0" x2="0" y2="1"><stop offset="0" class="h1"/><stop offset="1" class="h0"/></linearGradient>
- <radialGradient id="sgl"><stop offset=".3" class="s0"/><stop offset="1" class="s1"/></radialGradient>
- <linearGradient id="dg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" class="g0"/><stop offset=".66" class="g1"/><stop offset="1" class="g1"/></linearGradient>
- <pattern id="fur" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(26.565)"><rect width="9" height="1.7" class="fu"/></pattern>
- <pattern id="dot" width="14" height="7" patternUnits="userSpaceOnUse"><circle cx="3.5" cy="1.75" r="1.7" class="bo"/><circle cx="10.5" cy="5.25" r="1.7" class="bo"/></pattern>
- <pattern id="rip" width="34" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(-26.565)"><path d="M3 6q5-3.5 10 0t10 0" class="ri"/></pattern>
- </defs>`;
- g+=`<circle cx="1330" cy="${HZ-18}" r="170" class="sg"/><circle cx="1330" cy="${HZ-18}" r="60" class="su"/>`;
- g+=`<rect x="-2400" y="${HZ-120}" width="6400" height="120" fill="url(#hf)"/><rect x="-2400" y="${HZ}" width="6400" height="400" class="gr"/>`;
- for(const o of tiles.values()){
-  const [x,y]=P(o.i,o.j);if(y>620)continue;
-  const q=pts([[x,y],[x+TW/2,y+TH/2],[x,y+TH],[x-TW/2,y+TH/2]]);
-  g+=`<g data-k="${o.i},${o.j}"><polygon class="t ${o.t}${o.s2}" points="${q}"/><polygon class="x x-${o.t}" points="${q}"/></g>`;
- }
- g+=`<rect x="-2400" y="${HZ}" width="6400" height="210" fill="url(#hg)" pointer-events="none"/>`;
- const hs=HOUSES.slice().sort((a,b)=>(a[0]+a[1])-(b[0]+b[1])||a[0]-b[0]);
- g+='<g class="sh">'+hs.map(([i,j])=>{const [x,y]=P(i,j);return `<ellipse cx="${x-66}" cy="${y+TH/2+2}" rx="78" ry="22"/>`}).join('')+'</g>';
- for(const [i,j] of hs){
-  const [x,y]=P(i,j),cy=y+TH/2,hw=22,H=96,rx=TW*.39,ry=TH*.39,by=cy-hw;
-  const L=[x-TW/2,cy],B=[x,cy+TH/2],Rt=[x+TW/2,cy],T=[x,y],up=p=>[p[0],p[1]-hw];
-  g+=poly([L,B,up(B),up(L)],'class="wl"')+poly([B,Rt,up(Rt),up(B)],'class="wr"')+poly([up(T),up(Rt),up(B),up(L)],'class="wt"');
-  if(!isHouse(i+1,j)){const c=[x+TW/4,cy+TH/4],u=[TW*.06,-TH*.06];g+=poly([[c[0]-u[0],c[1]-u[1]],[c[0]+u[0],c[1]+u[1]],[c[0]+u[0],c[1]+u[1]-16],[c[0]-u[0],c[1]-u[1]-16]],'class="ho"')}
-  const P0=[x-rx,by],P1=[x-rx,by-H*.38],P2=[x-rx*.32,by-H*.9],P3=[x,by-H];
-  g+=`<path class="dm" d="M${f(P0[0])} ${f(P0[1])}C${f(P1[0])} ${f(P1[1])} ${f(P2[0])} ${f(P2[1])} ${x} ${by-H}C${f(2*x-P2[0])} ${f(P2[1])} ${f(2*x-P1[0])} ${f(P1[1])} ${f(x+rx)} ${f(by)}A${f(rx)} ${f(ry)} 0 0 1 ${f(x-rx)} ${f(by)}Z"/>`;
-  for(const t of [.2,.42,.62,.8]){const u=1-t,bx=u*u*u*P0[0]+3*u*u*t*P1[0]+3*u*t*t*P2[0]+t*t*t*P3[0],bz=u*u*u*P0[1]+3*u*u*t*P1[1]+3*u*t*t*P2[1]+t*t*t*P3[1],w=x-bx;g+=`<path class="bc" d="M${f(bx)} ${f(bz)}A${f(w)} ${f(ry*w/rx)} 0 0 0 ${f(x+w)} ${f(bz)}"/>`}
-  g+=`<path class="dl" d="M${x} ${by-H}C${f(2*x-P2[0])} ${f(P2[1])} ${f(2*x-P1[0])} ${f(P1[1])} ${f(x+rx)} ${f(by)}"/>`;
-  g+=`<ellipse class="ho" cx="${x}" cy="${by-H+5}" rx="3.6" ry="1.8"/>`;
- }
- map.innerHTML=g;
- for(const el of map.querySelectorAll('[data-k]')){const o=tiles.get(el.dataset.k);o.a=el.firstChild;o.b=el.lastChild}
- const setT=(o,t)=>{o.t=t;if(o.a){o.a.setAttribute('class',`t ${t}${o.s2}`);o.b.setAttribute('class',`x x-${t}`)}};
- const nb=o=>[[1,0],[-1,0],[0,1],[0,-1]].map(([a,b])=>tiles.get((o.i+a)+','+(o.j+b))).filter(Boolean);
- const isWet=t=>t==='can'||t==='cot'||t==='wet';
- map.addEventListener('click',e=>{
-  const el=e.target.closest('[data-k]');if(!el)return;
-  const s=tiles.get(el.dataset.k);if(!s||s.t!=='dry')return;
-  const prev=new Map([[s,null]]),q=[s];let hit=null;
-  while(q.length){const o=q.shift();if(isWet(o.t)){hit=o;break}for(const n of nb(o))if(!prev.has(n)&&n.t!=='pl'){prev.set(n,o);q.push(n)}}
-  if(!hit)return;
-  const path=[];for(let o=prev.get(hit);o;o=prev.get(o))path.push(o);
-  path.filter(o=>o.t==='dry').forEach((o,n)=>setTimeout(()=>{if(o.t!=='dry')return;setT(o,'wet');setTimeout(()=>setT(o,'cot'),calm?0:900)},calm?0:n*110));
- });
- const mq=matchMedia('(min-width: 900px)');
- const fit=()=>map.setAttribute('preserveAspectRatio',mq.matches?'xMidYMax meet':'xMidYMax slice');
- fit();mq.addEventListener('change',fit);
+/* ---------- Day and night ---------- */
+const root=document.documentElement,sysDark=matchMedia('(prefers-color-scheme:dark)');
+const isDark=()=>root.dataset.theme?root.dataset.theme==='dark':sysDark.matches;
+const SUN='M12 6.5a5.5 5.5 0 1 0 0 11 5.5 5.5 0 0 0 0-11ZM10.8 0h2.4v4h-2.4zM10.8 20h2.4v4h-2.4zM0 10.8h4v2.4H0zM20 10.8h4v2.4h-4zM3 4.7 4.7 3l2.8 2.8-1.7 1.7zM16.5 18.2l1.7-1.7L21 19.3 19.3 21zM3 19.3l2.8-2.8 1.7 1.7L4.7 21zM16.5 5.8 19.3 3 21 4.7l-2.8 2.8z',MOON='M10 1.5A10.5 10.5 0 1 0 22.5 14 8.5 8.5 0 0 1 10 1.5Z';
+const showMode=()=>{const d=isDark();$('bar').content=d?'#03141a':'#7cc5bc';$('orb').textContent=d?'moon':'sun';$('mode').querySelector('path').setAttribute('d',d?SUN:MOON);$('mode').querySelector('span').textContent=d?'Day':'Night';$('mode').setAttribute('aria-label',d?'Switch to day colours':'Switch to night colours')};
+const flip=e=>{
+ const go=()=>{root.dataset.theme=isDark()?'light':'dark';try{localStorage.setItem('time-of-day',root.dataset.theme)}catch(e){}showMode()};
+ if(calm||!document.startViewTransition)return go();
+ const b=e.currentTarget.getBoundingClientRect();
+ root.style.setProperty('--x',(e.clientX||b.left+b.width/2)+'px');root.style.setProperty('--y',(e.clientY||b.top+b.height/2)+'px');
+ document.startViewTransition(go);
+};
+$('mode').addEventListener('click',flip);sysDark.addEventListener('change',showMode);showMode();
+
+/* ---------- Sprites: x, y is where they touch the ground ---------- */
+const HW=132,HH=66; /* a house fills one tile */
+/* Trees are plants, so in infrared they are red too */
+const tree=(x,y,h,w,c)=>`<path d="M${x} ${y}V${r1(y-h*.4)}" stroke="var(--face)" stroke-width="4"/><path d="M${x} ${y-h}C${r1(x+w*1.1)} ${r1(y-h*.72)} ${r1(x+w)} ${r1(y-h*.16)} ${x} ${r1(y-h*.14)}C${r1(x-w)} ${r1(y-h*.16)} ${r1(x-w*1.1)} ${r1(y-h*.72)} ${x} ${y-h}Z" fill="var(--crop${c})"/><path d="M${x} ${y-h}C${r1(x-w*.1)} ${r1(y-h*.7)} ${r1(x-w*.3)} ${r1(y-h*.3)} ${x} ${r1(y-h*.14)}C${r1(x-w)} ${r1(y-h*.16)} ${r1(x-w*1.1)} ${r1(y-h*.72)} ${x} ${y-h}Z" fill="var(--face)"/>`;
+/* The old square tower of Harran */
+const tower=(x,t)=>{
+ const w=36,h=18,H=222;let s='';
+ s+=`<polygon points="${pts([[x-w,t],[x,t+h],[x,t+h-H+26],[x-13,t+h-H+6],[x-24,t-H+20],[x-w,t-H+34]])}" fill="var(--w4)"/><polygon points="${pts([[x,t+h],[x+w,t],[x+w,t-H-8],[x+22,t-H+2],[x+10,t-H+24],[x,t+h-H+26]])}" fill="var(--w2)"/>`;
+ s+=`<path d="M-8 0V-28a8 8 0 0 1 16 0V0Z" transform="matrix(1 -.5 0 1 ${x+18} ${t-H+94})" fill="var(--hole)"/><path d="M-7 0V-24a7 7 0 0 1 14 0V0Z" transform="matrix(1 .5 0 1 ${x-18} ${t-H+96})" fill="var(--hole)" opacity=".8"/>`;
+ for(const v of [70,132])s+=`<path d="M${x-w} ${t-v}L${x} ${t-v+h}L${x+w} ${t-v}" fill="none" stroke="var(--w3)" stroke-width="3"/>`;
+ return s;
+};
+/* A beehive house: a square room under a brick dome, lit from the right */
+const house=(x,cy,k)=>{
+ const wall=36,g=.95,L=[x-HW/2*g,cy],B=[x,cy+HH/2*g],R=[x+HW/2*g,cy],T=[x,cy-HH/2*g],up=v=>[v[0],v[1]-wall];
+ let s=`<polygon points="${pts([L,B,up(B),up(L)])}" fill="var(--w4)"/><polygon points="${pts([B,R,up(R),up(B)])}" fill="var(--w2)"/><polygon points="${pts([up(T),up(R),up(B),up(L)])}" fill="var(--w3)"/>`;
+ const rx=HW*.41,ry=HH*.41,by=cy-wall+3,H=122*k,X=[rx,rx*.9,rx*.62,11],Y=[0,H*.4,H*.8,H-4];
+ const bz=(t,q)=>{const u=1-t;return u*u*u*q[0]+3*u*u*t*q[1]+3*u*t*t*q[2]+t*t*t*q[3]};
+ const rise=`M${r1(x-rx)} ${r1(by)}C${r1(x-X[1])} ${r1(by-Y[1])} ${r1(x-X[2])} ${r1(by-Y[2])} ${x-X[3]} ${r1(by-Y[3])}`;
+ s+=`<path d="${rise}Q${x} ${r1(by-H-7)} ${x+X[3]} ${r1(by-Y[3])}C${r1(x+X[2])} ${r1(by-Y[2])} ${r1(x+X[1])} ${r1(by-Y[1])} ${r1(x+rx)} ${r1(by)}A${r1(rx)} ${r1(ry)} 0 0 1 ${r1(x-rx)} ${r1(by)}Z" fill="var(--w1)"/>`;
+ s+=`<path d="${rise}Q${x-5} ${r1(by-H-3)} ${x-1} ${r1(by-H-1)}C${r1(x-rx*.1)} ${r1(by-H*.74)} ${r1(x-rx*.3)} ${r1(by-H*.34)} ${r1(x-rx*.22)} ${r1(by+ry*.975)}A${r1(rx)} ${r1(ry)} 0 0 1 ${r1(x-rx)} ${r1(by)}Z" fill="var(--w3)"/>`;
+ for(let n=1;n<9;n++){const t=n/9.4,w=bz(t,X),v=by-bz(t,Y);s+=`<path d="M${r1(x-w)} ${r1(v)}A${r1(w)} ${r1(w*ry/rx)} 0 0 0 ${r1(x+w)} ${r1(v)}" fill="none" stroke="var(--w4)" stroke-width="1.3" stroke-opacity=".6"/>`}
+ s+=`<ellipse cx="${x}" cy="${r1(by-H+1)}" rx="6.5" ry="3" fill="var(--hole)"/>`;
+ return s+`<path d="M-10 0V-16a10 10 0 0 1 20 0V0Z" transform="matrix(1 -.5 0 1 ${r1((B[0]+R[0])/2)} ${r1((B[1]+R[1])/2)})" fill="var(--hole)"/>`;
+};
+
+/* ---------- The plain: an isometric field map ----------
+   Grid lines i and j. The canal runs along column i = -1, the road along row j = -1; they meet at (X0, HZ). */
+const map=$('plain'),TW=HW,TH=HH,HZ=300,X0=1060,rnd=seeded(77);
+const P=(i,j)=>[X0+(i-j)*TW/2,HZ+(i+j)*TH/2];
+const HOUSES=[[0,0,1],[1,0,1.12],[2,0,.92],[3,0,1.04],[4,0,.88],[0,1,.9],[1,1,1.06],[2,1,.9],[1,2,.96]];
+const kind=(i,j)=>i===-1?'canal':j===-1?'road':HOUSES.some(h=>h[0]===i&&h[1]===j)?'house':'field';
+
+/* 1. Cut the land into rectangular fields */
+const key=(i,j)=>i+','+j,cell=new Map(),fields=[];
+const near=(i,j)=>{const [x,y]=P(i,j);return x>-900&&x<2500&&y>HZ-TH*1.5&&y<790};
+const SIZES=[[2,2],[1,2],[2,1],[1,3],[3,1],[2,3],[3,2],[1,1]];
+for(let d=-4;d<=16;d++)for(let i=-30;i<=30;i++){
+ const j=d-i;if(!near(i,j)||cell.has(key(i,j))||kind(i,j)!=='field')continue;
+ const fits=SIZES.filter(([a,b])=>{for(let u=0;u<a;u++)for(let v=0;v<b;v++)if(cell.has(key(i+u,j+v))||kind(i+u,j+v)!=='field')return false;return true});
+ const [a,b]=fits[Math.floor(rnd()*Math.min(fits.length,6))];
+ const f={id:fields.length,i,j,a,b,tone:1+Math.floor(rnd()*3),along:rnd()<.5?1:0};
+ const away=i>=0?i:-1-i-a;
+ f.sown=rnd()<(away<=1?.92:away<=3?.5:.12);
+ for(let u=0;u<a;u++)for(let v=0;v<b;v++)cell.set(key(i+u,j+v),f);
+ fields.push(f);
 }
 
-/* One-ink drawings for projects without screenshots */
-const dots=(id,r,s)=>`<pattern id="${id}" width="${s}" height="${s}" patternUnits="userSpaceOnUse" patternTransform="rotate(30)"><rect width="${s}" height="${s}" class="pp"/><circle cx="${s/2}" cy="${s/2}" r="${r}" class="ik"/></pattern>`;
+/* 2. Ditches follow field edges: shortest way from the canal to every corner */
+const at=(i,j)=>{const k=kind(i,j);return k==='field'?cell.get(key(i,j)):k};
+const from=new Map(),dist=new Map(),queue=[];
+for(let j=-1;j<18;j++)for(const i of [-1,0]){from.set(key(i,j),null);dist.set(key(i,j),0);queue.push([i,j])}
+while(queue.length){
+ const [i,j]=queue.shift();
+ for(const [di,dj] of [[1,0],[-1,0],[0,1],[0,-1]]){
+  const n=[i+di,j+dj],k=key(...n);if(from.has(k)||!near(...n))continue;
+  const a=di?at(Math.min(i,n[0]),j-1):at(i-1,Math.min(j,n[1])),b=di?at(Math.min(i,n[0]),j):at(i,Math.min(j,n[1]));
+  const culvert=dj&&a==='road'&&b==='road';
+  if(!a||!b||(a===b&&!culvert))continue;
+  from.set(k,[i,j]);dist.set(k,dist.get(key(i,j))+1);queue.push(n);
+ }
+}
+for(const f of fields){
+ let best=null;
+ for(let u=0;u<=f.a;u++)for(let v=0;v<=f.b;v++){if(u&&v&&u<f.a&&v<f.b)continue;const c=[f.i+u,f.j+v],d=dist.get(key(...c));if(d!==undefined&&(!best||d<best.d))best={c,d}}
+ f.gate=best;
+}
+
+/* 3. Draw it, back to front */
+const iso=(du,dv)=>`matrix(${TW/2*du} ${TH/2*du} ${-TW/2*dv} ${TH/2*dv} ${X0} ${HZ})`;
+const boll=(du,dv)=>{/* 4 x 4 dots that stay round on screen although the pattern is slanted */
+ const a=TW/2*du,b=TH/2*du,c=-TW/2*dv,d=TH/2*dv,D=a*d-b*c,inv=[d/D,-b/D,-c/D,a/D].map(v=>+v.toFixed(5)).join(' ');
+ return Array.from({length:16},(_,n)=>`<circle class="b" r="2.35" transform="translate(${n%4+.5} ${(n>>2)+.5}) matrix(${inv} 0 0)"/>`).join('')};
+const pat=(id,du,dv,body,n=1)=>`<pattern id="${id}" width="${n}" height="${n}" patternUnits="userSpaceOnUse" patternTransform="${iso(du,dv)}">${body}</pattern>`;
+let s=`<defs>
+<clipPath id="ground"><rect x="-2400" y="${HZ}" width="6400" height="600"/></clipPath>
+<clipPath id="channel"><polygon points="${pts([P(-.86,-3),P(-.12,-3),P(-.12,18),P(-.86,18)])}"/></clipPath>
+<linearGradient id="hz" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--haze)"/><stop offset="1" stop-color="var(--haze)" stop-opacity="0"/></linearGradient>
+${pat('fu0',1,.2,'<rect width="1" height=".3" fill="var(--fur)"/>')}${pat('fu1',.2,1,'<rect width=".3" height="1" fill="var(--fur)"/>')}
+${pat('bo0',.125,.2,boll(.125,.2),4)}${pat('bo1',.2,.125,boll(.2,.125),4)}
+</defs><style>.b{fill:var(--boll)}</style>`;
+const star=seeded(5);
+s+=`<g id="sky"><g class="st">`+Array.from({length:30},(_,n)=>`<circle cx="${r1(900+(n%10+.15+star()*.7)*112)}" cy="${r1(-24+(Math.floor(n/10)+.1+star()*.8)*82)}" r="${r1(.8+star()*1.3)}"/>`).join('')+`</g><circle cx="1300" cy="168" r="132" fill="var(--sun)"/><g class="cr"><circle cx="1262" cy="120" r="17"/><circle cx="1338" cy="96" r="10"/><circle cx="1352" cy="150" r="22"/><circle cx="1300" cy="176" r="9"/></g></g>`;
+s+=`<path fill="var(--hill1)" d="M-2400 302V262C-1500 240 -900 268 -300 252S420 264 760 240S1180 250 1420 226S1900 250 2400 232S3400 250 4000 244V302Z"/>`;
+s+=`<path fill="var(--hill2)" d="M-2400 302V286C-1600 272 -700 290 -100 278S560 288 900 274S1500 264 1760 256S2500 282 4000 270V302Z"/>`;
+s+=`<g clip-path="url(#ground)"><rect x="-2400" y="${HZ}" width="6400" height="600" fill="var(--path)"/>`;
+const start=f=>f.sown&&calm?'crop':'dry';
+for(const f of fields){
+ const g=.035,q=[P(f.i+g,f.j+g),P(f.i+f.a-g,f.j+g),P(f.i+f.a-g,f.j+f.b-g),P(f.i+g,f.j+f.b-g)],[,R,B,L]=q,up=v=>[v[0],v[1]-7];
+ s+=`<g class="${start(f)} c${f.tone}" data-f="${f.id}"><polygon class="side" points="${pts([up(L),L,B,R,up(R),up(B)])}"/><g class="top"><polygon class="f" points="${pts(q)}"/><polygon class="fu" points="${pts(q)}" fill="url(#fu${f.along})"/><polygon class="bo" points="${pts(q)}" fill="url(#bo${f.along})"/></g></g>`;
+}
+s+=`<g id="ditches"></g>`;
+s+=`<polygon points="${pts([P(-1,-3),P(0,-3),P(0,18),P(-1,18)])}" fill="var(--bank)"/><polygon points="${pts([P(-.86,-3),P(-.12,-3),P(-.12,18),P(-.86,18)])}" fill="var(--water)"/>`;
+{const a=P(-.86,-3),b=P(-.86,18);s+=`<polygon points="${pts([a,b,[b[0],b[1]+15],[a[0],a[1]+15]])}" fill="var(--deep)" clip-path="url(#channel)"/>`}
+s+=`<polygon points="${pts([P(-3,-.92),P(24,-.92),P(24,-.08),P(-3,-.08)])}" fill="var(--road)"/>`;
+s+=`</g><rect x="-2400" y="${HZ-1}" width="6400" height="132" fill="url(#hz)" pointer-events="none"/><g pointer-events="none">`;
+
+s+=tree(1392,312,86,17,3)+tree(1425,318,104,19,1)+tower(1484,316)+tree(1546,336,92,18,2);
+const rows=HOUSES.slice().sort((a,b)=>(a[0]+a[1])-(b[0]+b[1])||a[0]-b[0]);
+s+=`<g fill="var(--water)" opacity=".2">`+rows.map(([i,j])=>{const [x,y]=P(i,j);return `<polygon points="${pts([[x-TW/2,y+TH/2],[x,y+TH],[x-78,y+TH+28],[x-TW/2-78,y+TH/2+28]])}"/>`}).join('')+`</g>`;
+for(const [i,j,k] of rows){const [x,y]=P(i,j);s+=house(x,y+TH/2,k)}
+s+=tree(1478,506,96,19,1)+`</g>`;
+map.innerHTML=s;
+
+/* Ripples drift down the canal; the pattern repeats every three tiles, which is exactly how far one loop moves */
+{const w=seeded(9);let g='';
+ for(let k=0;k<8;k++)for(const [u,v] of [[-.3,.25],[-.52,1.1],[-.26,1.9],[-.46,2.55]]){const [x,y]=P(u,k*3+v-1),l=9+Math.round((v*7)%5);g+=`<path d="M${r1(x-l*1.5)} ${r1(y)}q${l/2} -${r1(l*.42)} ${l} 0t${l} 0t${l} 0"/>`}
+ $('waves').innerHTML=g;
+ $('canal').style.clipPath=`polygon(${[P(-.78,2.1),P(-.14,2.1),P(-.14,18),P(-.78,18)].map(p=>`calc(var(--s)*${r1(p[0])}) calc(var(--s)*${r1(p[1])})`).join(',')})`}
+
+/* Northern bald ibises, the birds of Birecik */
+const ibis=(x,y,k)=>`<path transform="translate(${x} ${y}) scale(${k})" d="M0 0C6 -3 13 -3 19 -1.5C24 -3.5 28 -3 30 -1C35 -.5 39 1.5 41 6C37 3 33 2 29 2.2C25 4.5 20 5 16 4.5C11 6 5 5.5 -4 4C-3 2.5 -2 1 0 0ZM9 -1C7 -9 2 -17 -7 -22C5 -22 15 -14 20 -1.5ZM13 3C10 9 6 13 -1 16C8 17 16 12 20 4Z"/>`;
+$('flock').innerHTML=ibis(965,70,.8)+ibis(1025,48,.72)+ibis(1017,96,.7)+ibis(1081,30,.62)+ibis(1077,118,.6);
+
+/* 4. Watering */
+for(const el of map.querySelectorAll('[data-f]'))fields[el.dataset.f].el=el;
+const ready=new Map(),set=(f,c)=>{f.state=c;f.el.setAttribute('class',c+' c'+f.tone)};
+const water=(f,step)=>{
+ if(!f.gate||f.state)return;
+ const now=performance.now(),chain=[];let c=f.gate.c;
+ while(from.get(key(...c))&&!ready.has(key(...c))){chain.unshift(c);c=from.get(key(...c))}
+ let t=Math.max(now,ready.get(key(...c))||0);
+ for(const n of chain){
+  const [a,b]=[P(...c),P(...n)],l=document.createElementNS('http://www.w3.org/2000/svg','line');
+  l.setAttribute('x1',r1(a[0]));l.setAttribute('y1',r1(a[1]));l.setAttribute('x2',r1(b[0]));l.setAttribute('y2',r1(b[1]));l.setAttribute('pathLength',1);
+  l.style.setProperty('--d',step+'ms');l.style.animationDelay=r1(t-now)+'ms';$('ditches').append(l);
+  t+=step;ready.set(key(...n),t);c=n;
+ }
+ if(calm){set(f,'crop');return}
+ f.state='waiting'; /* one click is enough while the water is on its way */
+ setTimeout(()=>set(f,'wet'),t-now);setTimeout(()=>set(f,'crop'),t-now+380);
+};
+fields.filter(f=>f.sown&&f.gate).sort((a,b)=>a.gate.d-b.gate.d||a.j-b.j).forEach((f,n)=>calm?water(f,0):setTimeout(()=>water(f,120),350+Math.min(n*16,700)));
+map.addEventListener('click',e=>{
+ if(e.target.closest('#sky'))return flip(e);
+ const el=e.target.closest('[data-f]');if(el)water(fields[el.dataset.f],110);
+});
+$('irrigate').addEventListener('click',()=>{
+ const box=map.parentNode.getBoundingClientRect(),dry=fields.filter(f=>{if(f.state||!f.gate)return false;const r=f.el.getBoundingClientRect(),x=(r.left+r.right)/2,y=(r.top+r.bottom)/2;return x>box.left&&x<box.right&&y<box.bottom});
+ const f=dry.sort((a,b)=>a.gate.d-b.gate.d)[Math.floor(Math.random()*Math.min(4,dry.length))];if(f)water(f,110);
+});
+
+/* Rest while out of sight */
+{const sc=map.parentNode,seen=new IntersectionObserver(([e])=>sc.classList.toggle('off',!e.isIntersecting));seen.observe(sc)}
+
+/* Copy email */
+for(const b of document.querySelectorAll('[data-copy]')){
+ const label=b.textContent;let timer;
+ b.addEventListener('click',async()=>{
+  try{await navigator.clipboard.writeText(b.dataset.copy);b.textContent='Copied'}catch(e){b.textContent='Couldn’t copy'}
+  clearTimeout(timer);timer=setTimeout(()=>{b.textContent=label},1800);
+ });
+}
+
+/* ---------- Project pictures ----------
+   Drawn in the same isometric world. To show a real screenshot instead, set data-img and data-alt on the <figure>. */
+const poly=(a,fill,more='')=>`<polygon points="${pts(a)}" fill="${fill}" ${more}/>`;
+const grid3=(ox,oy,c)=>(x,y,z=0)=>[ox+(x-y)*c,oy+(x+y)*c/2-z];
+const box=(I,x,y,z,a,b,h,top,left,right)=>poly([I(x,y+b,z+h),I(x+a,y+b,z+h),I(x+a,y+b,z),I(x,y+b,z)],left)+poly([I(x+a,y,z+h),I(x+a,y+b,z+h),I(x+a,y+b,z),I(x+a,y,z)],right)+poly([I(x,y,z+h),I(x+a,y,z+h),I(x+a,y+b,z+h),I(x,y+b,z+h)],top);
+const dot=(x,y,r,fill,more='')=>`<circle cx="${r1(x)}" cy="${r1(y)}" r="${r1(r)}" fill="${fill}" ${more}/>`;
+const text=(x,y,t,fill,more='')=>`<text x="${x}" y="${y}" fill="${fill}" font-family="Handjet,sans-serif" font-weight="680" font-size="29" ${more}>${t}</text>`;
+const drop=(x,y,r,fill)=>`<path d="M${x} ${r1(y-r*1.9)}C${r1(x-r*.55)} ${r1(y-r*.95)} ${r1(x-r)} ${r1(y-r*.5)} ${r1(x-r)} ${r1(y)}A${r} ${r} 0 0 0 ${r1(x+r)} ${r1(y)}C${r1(x+r)} ${r1(y-r*.5)} ${r1(x+r*.55)} ${r1(y-r*.95)} ${x} ${r1(y-r*1.9)}Z" fill="${fill}"/>`;
+const PALE='#e9f6ec',ROSE='#ff5f8c',AQUA='#8fdfd2',DEEP='#062a34';
 const ART={
- match(){
-  const r=R(11),N=6,c=24,x0=20,y0=28,g=[];
-  for(let y=0;y<N;y++){g[y]=[];for(let x=0;x<N;x++){let v,n=0;do{v=Math.floor(r()*5)}while(n++<30&&((x>1&&g[y][x-1]===v&&g[y][x-2]===v)||(y>1&&g[y-1][x]===v&&g[y-2][x]===v)));g[y][x]=v}}
-  const G=(v,x,y)=>v===0?`<circle cx="${x}" cy="${y}" r="7.5" class="ik"/>`:v===1?`<rect x="${x-7}" y="${y-7}" width="14" height="14" rx="2" class="ln" stroke-width="2.4"/>`:v===2?poly([[x,y-9],[x+9,y],[x,y+9],[x-9,y]],'class="ik"'):v===3?poly([[x,y-8],[x+8.5,y+7],[x-8.5,y+7]],'class="ln" stroke-width="2.3" stroke-linejoin="round"'):`<path d="M${x-7} ${y}H${x+7}M${x} ${y-7}V${y+7}" class="ln" stroke-width="5" stroke-linecap="round"/>`;
-  let s=`<rect x="${x0-6}" y="${y0-6}" width="${N*c+12}" height="${N*c+12}" rx="8" class="ln" stroke-width="1.4"/>`;
-  for(let y=0;y<N;y++)for(let x=0;x<N;x++)s+=G(g[y][x],x0+x*c+c/2,y0+y*c+c/2);
-  const hx=x0+2*c,hy=y0+3*c;
-  s+=`<rect x="${hx-1}" y="${hy-1}" width="${2*c+2}" height="${c+2}" rx="6" class="ln" stroke-width="1.6" stroke-dasharray="3 3"/><path d="M${hx+c/2} ${hy-4}q${c/2} -13 ${c} 0m-6 -5l6 5 1-7" class="ln" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>`;
-  const T=[[252,30,0],[220,82,12],[252,82,46],[286,82,9],[236,132,31],[268,132,12],[236,178,18]],E=[[0,1],[0,2],[0,3],[2,4],[2,5],[4,6]],best=[0,2,4,6];
-  for(const [a,b] of E)s+=`<line x1="${T[a][0]}" y1="${T[a][1]}" x2="${T[b][0]}" y2="${T[b][1]}" class="ln" stroke-width="${f(1+T[b][2]/12)}" stroke-linecap="round"/>`;
-  T.forEach((p,n)=>s+=`<circle cx="${p[0]}" cy="${p[1]}" r="6" class="${best.includes(n)?'ik':'pp'}" stroke="currentColor" stroke-width="1.8"/>`);
-  return s;
- },
+ /* A filter bed filling up with PFAS from the top, and the outlet concentration rising day by day */
  filter(){
-  let s=`<defs>${dots('pf-d',1.05,4.2)}${dots('pf-s',.9,7)}</defs>`;
-  const L=34,W=60,T=30,B=180,mid=L+W/2;
-  s+=`<rect x="${L}" y="${T}" width="${W}" height="52" class="ik"/><rect x="${L}" y="${T+52}" width="${W}" height="44" fill="url(#pf-d)"/><rect x="${L}" y="${T+96}" width="${W}" height="${B-T-96}" fill="url(#pf-s)"/>`;
-  s+=`<path d="M${L} ${T}V${B}A${W/2} 8 0 0 0 ${L+W} ${B}V${T}" class="ln" stroke-width="2"/><ellipse cx="${mid}" cy="${T}" rx="${W/2}" ry="8" class="pp" stroke="currentColor" stroke-width="2"/>`;
-  for(const y of [9,18])s+=`<path d="M${mid-7} ${y-4}l7 6 7-6" class="ln" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>`;
-  const X0=136,X1=306,Y0=170,Y1=36,sg=x=>1/(1+Math.exp(-(x-232)/12)),cv=[];
-  for(let x=X0;x<=X1;x+=2)cv.push([x,Y0-(Y0-Y1)*sg(x)]);
-  const Yt=Y0-(Y0-Y1)*.2,xc=232+12*Math.log(.25);
-  s+=`<path d="M${X0} ${Y0}L${pts(cv).replace(/ /g,'L')}L${X1} ${Y0}Z" fill="url(#pf-d)"/><path d="M${X0} ${Y1-6}V${Y0}H${X1+6}" class="ln" stroke-width="1.6"/>`;
-  s+=`<path d="M${pts(cv).replace(/ /g,'L')}" class="ln" stroke-width="2.6"/><line x1="${X0}" y1="${f(Yt)}" x2="${X1}" y2="${f(Yt)}" class="ln" stroke-width="1.4" stroke-dasharray="4 4"/>`;
-  s+=`<line x1="${f(xc)}" y1="${f(Yt)}" x2="${f(xc)}" y2="${Y0}" class="ln" stroke-width="1.4" stroke-dasharray="2 3"/><circle cx="${f(xc)}" cy="${f(Yt)}" r="5" class="pp" stroke="currentColor" stroke-width="2.4"/>`;
+  const cx=196,rx=72,ry=36,top=104,bot=356,I=grid3(cx,bot-46,46);let s='';
+  s+=box(I,-.4,-.4,-20,2.8,2.8,20,'#1c6b7b','#0f4f5e','#15596a');
+  s+=`<path d="M-1200 58H${cx-18}q18 0 18 18v44" fill="none" stroke="#2b8494" stroke-width="28"/><path d="M-1200 58H${cx-18}q18 0 18 18v44" fill="none" stroke="${AQUA}" stroke-width="14"/>`;
+  for(const [x,y] of [[-60,58],[-22,55],[14,61],[52,56],[92,60],[132,57],[168,59],[195,84]])s+=dot(x,y,4.6,ROSE);
+  s+=`<clipPath id="bed"><path d="M${cx-rx} ${top}V${bot}A${rx} ${ry} 0 0 0 ${cx+rx} ${bot}V${top}A${rx} ${ry} 0 0 0 ${cx-rx} ${top}Z"/></clipPath>`;
+  s+=`<g clip-path="url(#bed)"><rect x="${cx-rx}" y="${top}" width="${2*rx}" height="320" fill="${AQUA}"/><path d="M${cx-rx} 146A${rx} ${ry} 0 0 0 ${cx+rx} 146V440H${cx-rx}Z" fill="${PALE}"/>`;
+  for(const [x,y] of [[150,134],[176,152],[205,140],[232,154],[246,132],[222,128],[160,112]])s+=dot(x,y+6,4.6,ROSE);
+  for(let n=0;n<21;n++){const y=150+n*11.4,sat=1/(1+Math.exp((n-10.5)/1.9));if(sat<.02)continue;for(let k=0;k<15;k++){const a=Math.PI*(k+(n%2?.5:0))/14.5;s+=dot(cx-rx*Math.cos(a),y+ry*Math.sin(a)-2,6.6*sat,ROSE)}}
+  s+=`<path d="M${cx+rx-20} ${top}V${bot+20}h20V${top}Z" fill="${DEEP}" opacity=".14"/><path d="M${cx-rx+13} ${top+22}V${bot+4}" stroke="#fff" stroke-width="6" stroke-linecap="round" opacity=".7"/></g>`;
+  s+=`<path d="M${cx-rx} ${top}V${bot}A${rx} ${ry} 0 0 0 ${cx+rx} ${bot}V${top}" fill="none" stroke="#fff" stroke-width="3"/><ellipse cx="${cx}" cy="${top}" rx="${rx}" ry="${ry}" fill="#1c6b7b" stroke="#fff" stroke-width="3"/><path d="M${cx} 70v40" stroke="#2b8494" stroke-width="28"/><path d="M${cx} 70v42" stroke="${AQUA}" stroke-width="14"/><ellipse cx="${cx}" cy="111" rx="14" ry="7" fill="#2b8494"/>`;
+  const x0=352,y0=378,p=25,C=13,R=10;
+  for(let c=0;c<C;c++){const v=R/(1+Math.exp(-(c-8.3)/1.15));for(let r=0;r<R;r++){const q=Math.max(0,Math.min(1,v-r));if(q>.12||r!==3||c>2)s+=dot(x0+c*p,y0-r*p,q>.12?3+8.4*q:2.6,q>.12?ROSE:'#3b8d9b')}}
+  const yl=y0-2.5*p,xb=x0+8*p; /* the limit is three dots; day 8 is the first above it */
+  s+=`<path d="M${x0-12} ${yl}H${x0+(C-1)*p+14}" stroke="${PALE}" stroke-width="3" stroke-dasharray="2 9" stroke-linecap="round"/>`+text(x0-12,yl-13,'limit',PALE);
+  s+=`<path d="M${xb} ${y0+20}l-9 15h18Z" fill="${PALE}"/>`+text(xb,y0+64,'breakthrough',PALE,'text-anchor="middle"');
   return s;
  },
+ /* The farm below, its simulated twin above, joined by the soil sensors; in front, seven days of irrigation */
  field(){
-  const c=27,h=20,x0=16,y0=14,gap=x=>x>6?14:x>2?7:0,m=(x,y)=>.5+.42*Math.sin(x*.72+y*.9+.6)*Math.cos(y*.55-x*.31);
-  let s='';
-  for(const [a,b] of [[0,2],[3,6],[7,9]])s+=`<rect x="${x0+a*c+gap(a)-3}" y="${y0-3}" width="${(b-a+1)*c+6}" height="${5*h+6}" rx="4" class="ln" stroke-width="1.3"/>`;
-  for(let y=0;y<5;y++)for(let x=0;x<10;x++)s+=`<circle cx="${f(x0+x*c+gap(x)+c/2)}" cy="${f(y0+y*h+h/2)}" r="${f(1.6+6.4*m(x,y))}" class="ik"/>`;
-  s+='<line x1="12" y1="132" x2="308" y2="132" class="ln" stroke-width="2.4"/>';
-  for(const x of [56,154,262])s+=`<path d="M${x} 138c-3.2 4.6-4.6 6.6-4.6 8.6a4.6 4.6 0 0 0 9.2 0c0-2-1.4-4-4.6-8.6z" class="ik"/>`;
-  [0,24,0,12,30,0,16].forEach((v,n)=>{const x=34+n*38;s+=v?`<rect x="${x}" y="${190-v}" width="24" height="${v}" rx="2" class="ik"/>`:`<rect x="${x}" y="187" width="24" height="3" class="ik5"/>`});
-  return s+'<line x1="22" y1="190.5" x2="300" y2="190.5" class="ln" stroke-width="1.2"/>';
+  const I=grid3(322,210,43),H=152;let s='';
+  s+=box(I,-.25,-.25,-18,6.5,4.5,18,'var(--path)','var(--w4)','var(--w3)');
+  const zones=[[0,'var(--crop1)','bo0',9],[2.1,'var(--crop3)','bo0',9],[4.2,'var(--soil2)','fu0',0]];
+  for(const [x,fill,tex,h] of zones){const q=[I(x,0,h),I(x+1.8,0,h),I(x+1.8,4,h),I(x,4,h)];if(h)s+=poly([I(x,4,h),I(x+1.8,4,h),I(x+1.8,0,h),I(x+1.8,0),I(x+1.8,4),I(x,4)],'var(--face)');s+=poly(q,fill)+poly(q,`url(#${tex})`)}
+  const probes=[[.9,1.9],[3,1.9],[5.1,1.9]];
+  for(const [x,y] of probes){const a=I(x,y,4);s+=`<path d="M${a}V${a[1]-34}" stroke="${DEEP}" stroke-width="6" stroke-linecap="round"/>`+dot(a[0],a[1]-38,8,PALE,`stroke="${DEEP}" stroke-width="4"`)}
+  for(const [x,y] of probes){const a=I(x,y,50),b=I(x,y,H);s+=`<path d="M${a}L${b}" stroke="var(--ink)" stroke-width="3" stroke-dasharray="1 8" stroke-linecap="round"/>`}
+  s+=drop(...I(4.75,.9,64),9,'var(--art-w)')+drop(...I(5.5,2.9,84),9,'var(--art-w)')+drop(...I(4.9,3.3,40),7,'var(--art-w)');
+  s+=poly([I(-.25,-.25,H),I(6.25,-.25,H),I(6.25,4.25,H),I(-.25,4.25,H)],'light-dark(rgba(244,251,246,.82),rgba(5,34,42,.8))','stroke="var(--ink)" stroke-width="3" stroke-linejoin="round"');
+  const wet=[1,.72,.2],seed=seeded(31);
+  for(let y=0;y<8;y++)for(let z=0;z<3;z++)for(let k=0;k<4;k++){const c=I(z*2.1+.24+k*.44,y*.5+.25,H),v=Math.max(.12,Math.min(1,wet[z]+(seed()-.5)*.34));s+=`<ellipse cx="${r1(c[0])}" cy="${r1(c[1])}" rx="${r1(9.2*v)}" ry="${r1(4.6*v)}" fill="${z<2?'var(--crim)':'var(--art-w)'}"/>`}
+  [0,24,0,12,30,0,16].forEach((v,n)=>{s+=box(I,.05+n*.87,4.8,-18,.6,.6,6+v*1.7,'light-dark(#2f8fa0,#a6efe3)','light-dark(#083642,#3f9c93)','light-dark(#0b4453,#5bbdb1)')});
+  return s;
+ },
+ /* A match-3 board, and the search tree of the agent playing it: the more often a position is visited, the larger it is drawn */
+ match(){
+  const I=grid3(238,120,34),r=seeded(11),N=6,g=[];let s='';
+  for(let y=0;y<N;y++){g[y]=[];for(let x=0;x<N;x++){let v,n=0;do{v=Math.floor(r()*5)}while(n++<30&&((x>1&&g[y][x-1]===v&&g[y][x-2]===v)||(y>1&&g[y-1][x]===v&&g[y-2][x]===v)));g[y][x]=v}}
+  s+=poly([I(0,0,-66),I(6,0,-66),I(6,6,-66),I(0,6,-66)],DEEP,'opacity=".3"');
+  s+=box(I,-.3,-.3,-22,6.6,6.6,22,'#1c6b7b',DEEP,'#0b4453');
+  const swap=[[2,3],[3,3]],up=(x,y)=>swap.some(q=>q[0]===x&&q[1]===y)?13:0;
+  const piece=(v,x,y)=>{const sh=`<ellipse cx="${x}" cy="${y+3}" rx="15" ry="7" fill="${DEEP}" opacity=".45"/>`;
+   if(v===0)return sh+dot(x,y-10,13,'#fff6e2')+`<path d="M${x-13} ${y-10}a13 13 0 0 0 20 11a15 15 0 0 1 -16 -21a13 13 0 0 0 -4 10Z" fill="#9abbb1"/>`;
+   if(v===1)return sh+drop(x,y-8,12,AQUA)+`<path d="M${x-7} ${y-9}a8 8 0 0 0 6 8" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/>`;
+   if(v===2)return sh+`<path d="M${x-14} ${y}C${x-13} ${y-16} ${x-6} ${y-30} ${x} ${y-31}C${x+6} ${y-30} ${x+13} ${y-16} ${x+14} ${y}A14 7 0 0 1 ${x-14} ${y}Z" fill="#ffc588"/><path d="M${x-14} ${y}C${x-13} ${y-16} ${x-6} ${y-30} ${x} ${y-31}C${x-2} ${y-18} ${x-4} ${y-8} ${x-3} ${y+7}A14 7 0 0 1 ${x-14} ${y}Z" fill="#d98a4e"/>`;
+   if(v===3){const J=grid3(x,y-9,12);return sh+box(J,0,0,-9,1,1,17,'#ff9cb8','#b80f45','#f04077')}
+   return sh+poly([[x,y-32],[x+14,y-13],[x,y-6],[x-14,y-13]],'#c5e8dd')+poly([[x-14,y-13],[x,y-6],[x,y+6]],'#2f8fa0')+poly([[x+14,y-13],[x,y-6],[x,y+6]],'#7cc5bc')};
+  for(let y=0;y<N;y++)for(let x=0;x<N;x++){const u=up(x,y),c=I(x+.5,y+.5,u);
+   s+=u?box(I,x+.04,y+.04,0,.92,.92,u,PALE,'#7ea69e','#c5e8dd'):poly([I(x+.04,y+.04),I(x+.96,y+.04),I(x+.96,y+.96),I(x+.04,y+.96)],(x+y)%2?'#0f4a59':'#125565');
+   s+=piece(g[y][x],r1(c[0]),r1(c[1]))}
+  const T=[[583,66,1],[505,150,.6],[567,150,.68],[639,150,.95],[487,238,.5],[535,238,.5],[597,238,.88],[683,238,.6],[553,326,.55],[635,326,.82],[692,326,.45],[593,412,.5],[661,412,.75]],E=[[0,1],[0,2],[0,3],[1,4],[1,5],[3,6],[3,7],[6,8],[6,9],[7,10],[9,11],[9,12]],best=[0,3,6,9,12];
+  for(const [a,b] of E)s+=`<path d="M${T[a][0]} ${T[a][1]}L${T[b][0]} ${T[b][1]}" stroke="#ffd3df" stroke-width="${best.includes(a)&&best.includes(b)?7:2.5}" stroke-linecap="round"/>`;
+  T.forEach(([x,y,q],n)=>{const c=27*q,J=grid3(x,y-c/2,c);s+=best.includes(n)?box(J,0,0,-7*q,1,1,7*q,'#fff6e2','#9abbb1','#e3d3b4'):box(J,0,0,-7*q,1,1,7*q,'#1c6b7b',DEEP,'#0b4453')});
+  return s;
  }
 };
 for(const fg of document.querySelectorAll('.art')){
- const sv=fg.querySelector('svg'),fn=ART[fg.dataset.art];
- if(sv&&fn)sv.innerHTML=fn();
+ const sv=fg.querySelector('svg'),draw=ART[fg.dataset.art];
+ if(sv&&draw)sv.innerHTML=draw();
  if(fg.dataset.img){const im=new Image();im.alt=fg.dataset.alt||'';im.decoding='async';im.onload=()=>fg.append(im);im.src=fg.dataset.img}
 }
 
-/* Village skyline on the contact band */
-const vil=document.getElementById('village');
-if(vil){const r=R(99);let s='',x=-20;while(x<1640){const w=46+r()*30,h=w*(.85+r()*.25);s+=`<path d="M${f(x)} 90C${f(x)} ${f(90-h*.55)} ${f(x+w*.36)} ${f(90-h*.93)} ${f(x+w/2)} ${f(90-h)}C${f(x+w*.64)} ${f(90-h*.93)} ${f(x+w)} ${f(90-h*.55)} ${f(x+w)} 90Z"/>`;x+=w*(.82+r()*.1)}vil.innerHTML=s}
+/* ---------- Education: one dot a month ---------- */
+{
+ const col=(a,b,cls,html='',n=0)=>`<span class="${cls}" style="grid-column:${a+2}/${b+2}${n?`;--n:${n}`:''}">${html}</span>`;
+ const home=(a,b)=>Array.from({length:b-a},(_,k)=>col(a+k,a+k+1,'d')).join('');
+ let m=`<i></i>`+[...'JFMAMJJASOND'].map(c=>`<i>${c}</i>`).join('');
+ m+=`<b>2023</b>`+col(0,8,'lab end','Harran University')+home(8,12);
+ m+=`<b>2024</b>`+home(0,12);
+ m+=`<b>2025</b>`+home(0,2)+col(2,7,'run away','<span>Kraków</span>',5)+home(7,12);
+ m+=`<b>2026</b>`+home(0,1)+col(1,7,'run away','<span>Castelo Branco</span>',6)+home(7,12);
+ m+=`<b>2027</b>`+home(0,6)+col(6,9,'run slot','',3)+col(9,12,'lab ask-c','Traineeship');
+ $('months').innerHTML=m;
+}
 
-/* Copy email */
-for(const b of document.querySelectorAll('[data-copy]'))b.addEventListener('click',async()=>{
- const t=b.textContent;
- try{await navigator.clipboard.writeText(b.dataset.copy);b.textContent='Copied'}catch(e){b.textContent='Couldn’t copy'}
- setTimeout(()=>{b.textContent=t},1800);
-});
+/* ---------- The village again, at the far edge of the contact field ---------- */
+{
+ const at=(x,y,k,body)=>`<g transform="translate(${x} ${y}) scale(${k})">${body}</g>`;
+ const row=x=>at(x,196,.62,tree(-96,16,104,19,1)+tree(-128,6,84,17,3)+house(0,0,1.05)+house(132,0,.9)+house(66,33,1.08)+house(198,33,.94)+house(330,33,1)+tree(432,40,96,18,2))
+  +at(x+430,196,.62,house(0,20,.96)+house(128,20,1.1)+tree(222,24,92,18,1));
+ $('skyline').innerHTML=row(-560)+row(140)+at(778,196,.62,tower(0,8)+tree(66,18,100,19,3)+tree(98,26,78,16,1))+row(980)+row(1680);
+}
 }
 </script>
 </body>
