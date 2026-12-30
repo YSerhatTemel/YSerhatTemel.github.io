@@ -141,11 +141,17 @@ main{container-type:inline-size;--edge:max(5cqw,16px,calc((100cqw - 1240px)/2))}
 .also span{display:block;max-width:62em}
 
 /* ---------- Education ---------- */
-.tour{--k:1.8;--sea:light-dark(#0b4453,#06262f);
- --dry1:light-dark(#a9d0c5,#2c6d6d);--dry2:light-dark(#99c5b9,#256160);--dry3:light-dark(#b9dccf,#347a79);--dryl:light-dark(#7ea69e,#123c42);--dryr:light-dark(#9abbb1,#1a4e54);
+.tour{--k:1.8;
+ /* The colours of an ordinary map; crimson only for what I ask for, the traineeship */
+ --sea:light-dark(#1c6c82,#07293a);--shore:light-dark(#3b95a4,#0f4356);
+ --crop1:light-dark(#7fb978,#33724f);--crop2:light-dark(#72ad6d,#2b6645);--crop3:light-dark(#91c788,#3e825c);--face:light-dark(#457f50,#123626);--facer:light-dark(#569160,#1b4a35);
+ --dry1:light-dark(#ecdcae,#94875f);--dry2:light-dark(#e3d09c,#877a54);--dry3:light-dark(#f4e8c5,#a1946d);--dryl:light-dark(#b89f69,#4b422a);--dryr:light-dark(#cbb37c,#605638);
+ --snow1:light-dark(#fdfdf8,#dfe9e8);--snow2:light-dark(#ebefec,#c4d3d3);--snowl:light-dark(#a9bab9,#5b7476);--snowr:light-dark(#c5d1cf,#7b9294);
+ --brick1:light-dark(#d08a68,#a3684f);--brick2:light-dark(#a86149,#6f4238);--slate1:light-dark(#4a5f6b,#7f9aa3);--slate2:light-dark(#33454f,#58727c);
+ --asked:light-dark(#e2205a,#ff4d7d);
  position:relative;overflow:hidden;background:var(--sea);color:#f4fbf6}
 .tour .head{position:relative;z-index:2;padding-bottom:0;pointer-events:none}
-.tour .note{margin:14px 0 0;max-width:24em;color:#cfe9e2;text-wrap:pretty}
+.tour .note{margin:14px 0 0;max-width:24em;color:#e2f3ef;text-wrap:pretty}
 /* Narrow screens leave most of the Atlantic out and show the buildings larger */
 .map{position:relative;width:132.9%;margin:clamp(20px,72px - 5cqw,54px) 0 0 -32.8%;aspect-ratio:1280/400;cursor:pointer;-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent}
 .map svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
@@ -156,7 +162,8 @@ main{container-type:inline-size;--edge:max(5cqw,16px,calc((100cqw - 1240px)/2))}
 .map text{font:700 25px/1 Handjet,sans-serif;letter-spacing:.02em;fill:#fff;stroke:#06303a;stroke-width:5px;stroke-linejoin:round;paint-order:stroke;transition:opacity .5s .2s}
 .map .wait .grow,.goal.gone .grow,.goal:not(.flag) .grow{transform:scaleY(0)}
 .map .wait text,.goal.gone{opacity:0}
-.trail circle{r:calc(2px*var(--k));stroke:rgba(6,48,58,.4);stroke-width:1;animation:pop .4s backwards}
+.trail circle{r:calc(2.7px*var(--k));stroke:rgba(6,48,58,.6);stroke-width:1;animation:pop .4s backwards}
+.trail.asked circle{stroke:#fff;stroke-width:1.2}
 @keyframes pop{from{opacity:0;transform:translateY(-6px)}}
 .goal .ping{animation:ping 2.6s ease-out infinite}
 @keyframes ping{from{transform:scale(1);opacity:.9}70%,to{transform:scale(2.3);opacity:0}}
@@ -582,7 +589,7 @@ for(const fg of document.querySelectorAll('.art')){
 }
 
 /* ---------- Education: the places on a tile map ----------
-   Seen from the satellite, like the plain at the top: crimson grows, pale is dry, ivory is mountain, dark is water. */
+   Ordinary map colours, unlike the plain at the top: green land, sand where it is dry, white mountains, blue water. */
 {
  const LAND='AAAAAAVVVAVVVVVVAAAAAAVVUFVVVVVVAAAAAAVVUFVVVVVVAAAAABVVQVVVVVVVAAAAAFVVQVVVVVVVAAAAAdVVBVVVVVVVAAAAAfVVAVVVVVVVAAAAF9VUBVVVVVVVAAAAB9VUAVVVVVVVAAAAH9VUBVVRVVVVAAAAB1VUAVVQVVVVAAAAFVVVAVBRVVVVAAAABVVVAAAVVVVVAAAAFVVVABVVVVVVAAAABUUVAFVVVVVVABAABQRUAFVVVVVVABQAAAFUABVVVVVVAFQAAAFQABVVVVVVABUAAFFUARVVVVVVAFQAAEFQBVVVVVVVABQAAFBQBVVVVVVVAFQAAEVABVVVVVVVAAUAAFQABVVVVVVVBRUAAEQAFVVVVVVVAUFAAFABVVVVVVVVFQFAAFUVVVVVVVVVFUFQAFVVVVVVVVVVFRVAFVVVVVVVVVVVBUVUFVVVVVVVVVVVFRVQVVVVVVVVVVVVFAVQFVVVVVVVVVVVAAVQVVVVVVVVVVVVAAVRVVVVVVVVVVVVABAFVVVVVVVVVVVVABAFVVVVVVVVVVVVAAAVVVVVVVVVVVVVAABVVVVVVVVVVVVWAABVVVVVVVVVVVVaAAVVVVVVVVVVVVVaABVVVVVVVVVVVVVqAAFVVX_VVVVVVVVqAAFVVf9VVVVVVFVqAABVV_9VVVVRUFVqAABVX_VVVVVBQVVqAAAVV1VVVfVQUVVoAABVXVRVVVVAUVVoAAAVV1QVVVVAQFVoAABVXVQVVVUAAFVoAABVVQUFVVUAABVUBVRVFBUFVVUAABdUBVV1AAVBVVUAAA_VBVX9AEUAVVQAAAf0BVVVAEFAFVUAAAF9BVVUAAFQVVUBUAVVAZVUAABUFVUBVAVVBVWQAEBUFQQVVVVVBWaQAEAVFUFVVX_VBZqAAEAEFAVVVX9VBVmAAEAEBQFWlX_VFWqAAAAEBQVWlX9VBVaAAAAEAUFWpVRVBVZAAAFABQValVVVBVZAAAFQBQFWlVVVBVUAAEBABAFVVWlVAFUAVVAAAQBVVlqVAEAFVVAAAABBCWqVAAAVVVAAAAAABqqqAEBWqpAAAEAACqqqAFVaqqAAAAABRqqqAFWqqoAAAAAACqqqAKqqqqAAAAAABqqqAqqqqoAAAAAAGqqqAqqqqqgAAAAABqqqAqqqqqoACAAAKqqqAqqqqqqACgAAKqqqCqqqqqqAKoAAKqqqCqqqqqqgKqAAKqqqKqqqqqqgKqoWqqqqKqqqqqqqKqqWqqqqKqqqqqqqqqqaqqqqKqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq';
  const W=20,H=10,FIRST=18,PER=16,A='ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_';
@@ -591,7 +598,7 @@ for(const fg of document.querySelectorAll('.art')){
  const [ground,air]=$('map').children,r=seeded(23),tiles=[],rowsN=LAND.length/PER;
 
  /* 1. The ground, back to front; a side is drawn only where the next tile is lower */
- const tall=[-1,5,5,12],TOP=[,['var(--crop1)','var(--crop2)','var(--crop3)'],['var(--dry1)','var(--dry2)','var(--dry3)'],['var(--w1)','var(--w2)','var(--w1)']],LEFT=[,'var(--face)','var(--dryl)','var(--w4)'],RIGHT=[,'color-mix(in srgb,var(--face) 72%,var(--crop1))','var(--dryr)','var(--w3)'];
+ const tall=[-1,5,5,12],TOP=[,['var(--crop1)','var(--crop2)','var(--crop3)'],['var(--dry1)','var(--dry2)','var(--dry3)'],['var(--snow1)','var(--snow2)','var(--snow1)']],LEFT=[,'var(--face)','var(--dryl)','var(--snowl)'],RIGHT=[,'var(--facer)','var(--dryr)','var(--snowr)'];
  const patch=[];for(let n=0;n<900;n++)patch.push(Math.floor(r()*3));
  let g='',shore='';
  for(let i=0;i<rowsN;i++){
@@ -607,23 +614,23 @@ for(const fg of document.querySelectorAll('.art')){
   }
   for(const c in paint)g+=`<path d="${paint[c]}" fill="${c}"/>`;
  }
- g=`<path d="${shore}" fill="light-dark(#125565,#0a333d)"/>`+g;
+ g=`<path d="${shore}" fill="var(--shore)"/>`+g;
  const wave=seeded(12),waves=(q,c='')=>`<g${c} fill="none" stroke="var(--glint)" stroke-width="1.6" stroke-linecap="round" opacity=".5">`+q.map(p=>{const [x,y]=place(...p),l=6+Math.round(wave()*3);return `<path d="M${r1(x)} ${r1(y)}q${l/2} -${r1(l*.5)} ${l} 0t${l} 0t${l} 0"/>`}).join('')+'</g>';
  ground.innerHTML=g+waves([[-12,43.2],[-11.8,36.6],[-5.2,45.6],[3,56.5],[2.6,54.6],[5.6,39.8],[4.4,41.5],[12.6,34.9],[26.6,33.2],[31,43.2],[35.6,43.6]])+waves([[-29.5,36.6],[-25,34.4],[-20.5,37.2],[-16.5,34.8],[-30.5,33],[-21,32.4],[-14.6,38.4]],' class="atl"');
 
  /* 2. The buildings */
- const wall=(I,x,y,z,a,b,h)=>box(I,x,y,z,a,b,h,'var(--w3)','var(--w4)','var(--w2)'),slit=(p,l,w=2.4)=>`<path d="M${r1(p[0])} ${r1(p[1])}v-${l}" stroke="var(--hole)" stroke-width="${w}" stroke-linecap="round"/>`;
+ const wall=(I,x,y,z,a,b,h,c=['var(--w3)','var(--w4)','var(--w2)'])=>box(I,x,y,z,a,b,h,...c),slit=(p,l,w=2.4)=>`<path d="M${r1(p[0])} ${r1(p[1])}v-${l}" stroke="var(--hole)" stroke-width="${w}" stroke-linecap="round"/>`;
  const shade=(x,y,w,d)=>`<path d="M${x} ${y}l${w} ${w/2}l${-d} ${r1(d*.36)}l${-w} ${-w/2}z" fill="#021117" opacity=".3"/>`;
  const small=(x,y,k,body)=>`<g transform="translate(${x} ${y}) scale(${k})">${body}</g>`;
- const ROOF='#2f8fa0',ROOF2='#1c6b7b',GILT='#ffc588';
+ const BRICK=['var(--brick2)','var(--brick2)','var(--brick1)'],ROOF='var(--slate1)',ROOF2='var(--slate2)',GILT='#ffc588';
  /* Beehive houses and the old tower of Harran */
  const harran=()=>shade(-34,-2,36,30)+small(0,0,.36,tree(-104,-6,90,18,1)+tower(-58,-26)+house(26,-22,1.05)+house(92,11,.92)+tree(150,2,84,17,3));
  /* St Mary's in Kraków: two brick towers of different height, a gilt crown on the taller one */
  const mary=()=>{
   const I=grid3(0,0,11),T=1.2;let s=shade(-46,-14,40,26);
-  s+=poly([I(-3.4,.95),I(.2,.95),I(.2,.95,34),I(-3.4,.95,34)],'var(--w4)')+poly([I(-3.4,.95,34),I(.2,.95,34),I(.2,0,60),I(-3.4,0,60)],ROOF2)+poly([I(.2,.95,34),I(.2,-.95,34),I(.2,0,60)],'var(--w2)');
+  s+=poly([I(-3.4,.95),I(.2,.95),I(.2,.95,34),I(-3.4,.95,34)],BRICK[1])+poly([I(-3.4,.95,34),I(.2,.95,34),I(.2,0,60),I(-3.4,0,60)],ROOF2)+poly([I(.2,.95,34),I(.2,-.95,34),I(.2,0,60)],BRICK[2]);
   for(const x of [-3,-2.3,-1.6,-.9])s+=slit(I(x,.95,8),15);
-  const body=(y,h)=>{let t=wall(I,0,y,0,T,T,h);for(let z=14;z<h-16;z+=22)t+=slit(I(.4,y+T,z),10)+slit(I(.85,y+T,z),10)+slit(I(T,y+.8,z),10)+slit(I(T,y+.35,z),10);return t};
+  const body=(y,h)=>{let t=wall(I,0,y,0,T,T,h,BRICK);for(let z=14;z<h-16;z+=22)t+=slit(I(.4,y+T,z),10)+slit(I(.85,y+T,z),10)+slit(I(T,y+.8,z),10)+slit(I(T,y+.35,z),10);return t};
   const tip=(x,y,z,a,h)=>poly([I(x,y+a,z),I(x+a,y+a,z),I(x+a/2,y+a/2,z+h)],ROOF2)+poly([I(x+a,y+a,z),I(x+a,y,z),I(x+a/2,y+a/2,z+h)],ROOF);
   s+=body(-1.85,84)+tip(0,-1.85,84,.36,13)+tip(.84,-1.85,84,.36,13)+tip(0,-1.01,84,.36,13)+tip(.12,-1.73,84,.96,46)+tip(.84,-1.01,84,.36,13);
   const c=I(.6,-1.25,106);s+=`<ellipse cx="${r1(c[0])}" cy="${r1(c[1])}" rx="6.5" ry="3.4" fill="none" stroke="${GILT}" stroke-width="3"/>`;
@@ -641,15 +648,15 @@ for(const fg of document.querySelectorAll('.art')){
  };
  const spot=(id,[x,y],art,name,tx=0,anchor='middle')=>`<g id="${id}" transform="translate(${r1(x)} ${r1(y-5)})"><g class="up"><g class="grow">${art}</g><text x="${tx}" y="31" text-anchor="${anchor}">${name}</text></g></g>`;
  const HOME=place(38.8,37.16),KRK=place(19.94,50.06),CBR=place(-7.49,39.82),SEA=place(18.6,36.2);
- air.innerHTML=`<path id="tile" d="M-10 0l10 -5 10 5 -10 5z" fill="#fff" opacity="0"/>`+'<g class="trail"></g>'.repeat(3)+spot('krk',KRK,mary(),'Kraków')+spot('cbr',CBR,castle(),'Castelo Branco',-30,'start')+spot('urf',HOME,harran(),'Şanlıurfa')
-  +`<g class="goal gone" id="goal"><g class="up"><ellipse class="ping" rx="13" ry="6.5" fill="none" stroke="#ff8fb0" stroke-width="2.5"/><ellipse rx="13" ry="6.5" fill="none" stroke="#fff" stroke-width="3.5"/><g class="grow"><path d="M0 0V-44" stroke="#fff" stroke-width="3.5" stroke-linecap="round"/><path d="M1.5 -44l27 8l-27 9z" fill="${GILT}" stroke="#fff" stroke-width="2" stroke-linejoin="round"/></g><text text-anchor="middle"></text></g></g><g id="ibis"><g class="up"><g class="hover"></g></g></g>`;
+ air.innerHTML=`<path id="tile" d="M-10 0l10 -5 10 5 -10 5z" fill="#fff" opacity="0"/>`+'<g class="trail"></g>'.repeat(2)+'<g class="trail asked"></g>'+spot('krk',KRK,mary(),'Kraków')+spot('cbr',CBR,castle(),'Castelo Branco',-30,'start')+spot('urf',HOME,harran(),'Şanlıurfa')
+  +`<g class="goal gone" id="goal"><g class="up"><ellipse class="ping" rx="13" ry="6.5" fill="none" stroke="var(--asked)" stroke-width="2.5"/><ellipse rx="13" ry="6.5" fill="none" stroke="#fff" stroke-width="3.5"/><g class="grow"><path d="M0 0V-44" stroke="#fff" stroke-width="3.5" stroke-linecap="round"/><path d="M1.5 -44l27 8l-27 9z" fill="var(--asked)" stroke="#fff" stroke-width="2" stroke-linejoin="round"/></g><text text-anchor="middle"></text></g></g><g id="ibis"><g class="up"><g class="hover"></g></g></g>`;
 
  /* 3. One bird: out and home twice, then out again to look for the third place */
- const trails=[...air.querySelectorAll('.trail')],goal=$('goal'),word=goal.querySelector('text'),bird=$('ibis'),IVORY='#fff6e2',ROSY='#ffc3d3';
+ const trails=[...air.querySelectorAll('.trail')],goal=$('goal'),word=goal.querySelector('text'),bird=$('ibis'),IVORY='#fff6e2',ASKED='var(--asked)';
  const put=(el,[x,y])=>el.setAttribute('transform',`translate(${r1(x)} ${r1(y)})`),far=(a,b)=>Math.hypot(b[0]-a[0],b[1]-a[1]),time=(a,b)=>500+far(a,b)*1.3;
  const arc=(a,b)=>{const m=[(a[0]+b[0])/2,(a[1]+b[1])/2-28-far(a,b)*.2];return t=>[0,1].map(n=>(1-t)*(1-t)*a[n]+2*t*(1-t)*m[n]+t*t*b[n])};
  const size=()=>parseFloat(getComputedStyle(goal).getPropertyValue('--k'))||1;
- const dots=(k,to,fill,ms)=>{const f=arc(HOME,to),n=Math.round(far(HOME,to)/9/Math.sqrt(size()));trails[k].innerHTML=Array.from({length:Math.max(0,n-5)},(_,i)=>{const t=(i+4)/n,[x,y]=f(t);return `<circle cx="${r1(x)}" cy="${r1(y)}" r="2" fill="${fill}" style="animation-delay:${Math.round(ms*t)}ms"/>`}).join('')};
+ const dots=(k,to,fill,ms)=>{const f=arc(HOME,to),n=Math.round(far(HOME,to)/10.5/Math.sqrt(size()));trails[k].innerHTML=Array.from({length:Math.max(0,n-5)},(_,i)=>{const t=(i+4)/n,[x,y]=f(t);return `<circle cx="${r1(x)}" cy="${r1(y)}" r="2" fill="${fill}" style="animation-delay:${Math.round(ms*t)}ms"/>`}).join('')};
  let here=HOME,trip=null,run=0,played=calm,done=false;
  const face=dx=>{bird.querySelector('.hover').innerHTML=`<g transform="scale(${dx<0?-.62:.62} .62) translate(-17 3)">${ibis(0,0,1)}</g>`};
  const fly=async to=>{
@@ -667,12 +674,12 @@ for(const fg of document.querySelectorAll('.art')){
   goal.classList.toggle('flag',flag);goal.classList.remove('gone');
  };
  face(-1);put(bird,HOME);
- if(calm){settle();dots(2,SEA,ROSY,0);put(bird,here=SEA);mark(SEA,false)}else for(const id of ['krk','cbr'])$(id).classList.add('wait');
+ if(calm){settle();dots(2,SEA,ASKED,0);put(bird,here=SEA);mark(SEA,false)}else for(const id of ['krk','cbr'])$(id).classList.add('wait');
  const tour=async()=>{
   const me=++run;played=true;
   try{
    for(const [k,id,p] of [[0,'krk',KRK],[1,'cbr',CBR]]){dots(k,p,IVORY,time(HOME,p));await fly(p);$(id).classList.remove('wait');await fly(HOME)}
-   done=true;dots(2,SEA,ROSY,time(HOME,SEA));await fly(SEA);mark(SEA,false);
+   done=true;dots(2,SEA,ASKED,time(HOME,SEA));await fly(SEA);mark(SEA,false);
   }catch(e){if(me===run){settle();mark(SEA,false)}} // otherwise a click took over
  };
  new IntersectionObserver(([e])=>{$('map').classList.toggle('idle',!e.isIntersecting);if(!played&&e.intersectionRatio>.5)tour()},{threshold:[0,.51]}).observe($('map'));
@@ -684,7 +691,7 @@ for(const fg of document.querySelectorAll('.art')){
   const me=++run;played=true;
   if(trip&&trip.playState==='running'){const m=new DOMMatrixReadOnly(getComputedStyle(bird).transform);here=[m.e,m.f];trip.cancel()}
   if(!done)settle();
-  const up=to[1]>96*size();goal.classList.add('gone');bird.classList.toggle('high',up);bird.classList.toggle('beside',!up);dots(2,to,ROSY,700);
+  const up=to[1]>96*size();goal.classList.add('gone');bird.classList.toggle('high',up);bird.classList.toggle('beside',!up);dots(2,to,ASKED,700);
   try{await fly(to)}catch(x){return} // clicked again on the way
   if(me===run)mark(to,true);
  });
