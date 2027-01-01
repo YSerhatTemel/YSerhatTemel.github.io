@@ -128,6 +128,7 @@ main{container-type:inline-size;--edge:max(5cqw,16px,calc((100cqw - 1240px)/2))}
 .txt h3{font-size:clamp(40px,4.3cqw,56px)}
 .meta{margin:12px 0 0;font-size:15px;line-height:1.5;color:var(--mut);max-width:40em}
 .txt>p:not(.meta){margin:14px 0 0;max-width:38em}
+.links{display:flex;flex-wrap:wrap;column-gap:26px}
 .links a{display:inline-flex;align-items:center;min-height:44px;font-weight:660}
 @container (min-width:860px){
  .proj{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}
@@ -260,8 +261,9 @@ main{container-type:inline-size;--edge:max(5cqw,16px,calc((100cqw - 1240px)/2))}
    <h3>Damla</h3>
    <p class="meta">Irrigation planner with a data-assimilating digital twin, Python</p>
    <p>Each day, soil sensor readings correct a simulation of the farm (ensemble Kalman filter), and a planner (mixed-integer linear programming) schedules the next seven days of irrigation. In a 30-season synthetic test on a virtual farm with Şanlıurfa weather, it came within 2% of a planner that knows the farm’s true parameters, in both water use and yield.</p>
-   <p>58 automated tests, a Flask REST and server-sent events API, and a mobile dashboard.</p>
-   <p class="links"><a href="https://github.com/YSerhatTemel/Damla">Read the code on GitHub</a></p>
+   <p>It has also been compared with well-tuned irrigation rules that get the same amount of water, and tried on virtual fields that don’t follow its model. The README shows where it wins and where it doesn’t.</p>
+   <p>138 Python tests, a Flask REST and server-sent events API, and a mobile dashboard.</p>
+   <p class="links"><a href="https://yserhattemel.github.io/Damla/dist/damla-pano-demo.html">Open the demo (in Turkish)</a><a href="https://github.com/YSerhatTemel/Damla">Read the code on GitHub</a></p>
   </div>
  </article>
 
@@ -275,10 +277,11 @@ main{container-type:inline-size;--edge:max(5cqw,16px,calc((100cqw - 1240px)/2))}
   <figure class="art a-match" data-art="match" data-img="" data-alt=""><svg viewBox="0 0 720 480" aria-hidden="true"></svg></figure>
   <div class="txt">
    <h3>Kâhin</h3>
-   <p class="meta">AI playtesting for match-3 levels in C#, Python and JavaScript. Side project, v0.3</p>
-   <p>Estimates how hard a match-3 level is by letting AI agents play it before people do. Random, greedy and Monte Carlo tree search agents have played 30 sample levels, more than 12,000 games in all. The game rules are deterministic, and the C# and JavaScript versions are tested against games recorded from the Python one.</p>
+   <p class="meta">AI playtesting for match-3 levels in C#, Python and JavaScript. Side project, v0.4</p>
+   <p>AI agents play match-3 levels before people do, to show which ones are harder. Random, greedy and Monte Carlo tree search agents have played 30 sample levels, more than 12,000 games in all. The game rules are deterministic, and the C# and JavaScript versions are tested against games recorded from the Python one.</p>
+   <p>In Kâhin Lab, the browser demo, you can play the levels, paint your own and let the agents playtest it. The page then shows how hard your level is next to the 30 samples.</p>
    <p>Next come a playtest with real players, to see whether the agents’ win rates predict theirs, and the Unity game.</p>
-   <p class="links"><a href="https://github.com/YSerhatTemel/Kahin">Read the code on GitHub</a></p>
+   <p class="links"><a href="https://yserhattemel.github.io/Kahin/">Open the live demo</a><a href="https://github.com/YSerhatTemel/Kahin">Read the code on GitHub</a></p>
   </div>
  </article>
 </section>
